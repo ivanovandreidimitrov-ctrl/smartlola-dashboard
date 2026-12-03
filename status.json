@@ -1,6 +1,102 @@
 {
   "expenses": [
     {
+      "id": 640,
+      "date": "2026-12-01",
+      "description": "Doc 2829-0263 | Yog Fragola, Zenzero, Pomodori, Prosciutto Cotto, Uova, Sacch Ortofr",
+      "amount": 13.47,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "andrei",
+      "store": "Lidl Ivrea",
+      "receipt_items": [
+        {
+          "product_name": "Yog. da Bere Fragola",
+          "price": 1.49,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Zenzero 0.182kg",
+          "price": 0.41,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Pomodori Grappolo",
+          "price": 2.39,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Prosciutto Cotto",
+          "price": 5.99,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Uova a Terra M 30PZ",
+          "price": 3.18,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Sacch. Ortofr. Biograd",
+          "price": 0.81,
+          "quantity": 1.0,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": 639,
+      "date": "2026-12-01",
+      "description": "Doc 2923-0359 | Aglio 200gr",
+      "amount": 1.45,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "andrei",
+      "store": "Maxi Di Saronno (TO)",
+      "receipt_items": [
+        {
+          "product_name": "Aglio 200 GR",
+          "price": 1.45,
+          "quantity": 1.0,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": 641,
+      "date": "2026-11-28",
+      "description": "Doc 2584-0031 | Latte FR.INT 1l, C.Insieme, Sacchetto BIO",
+      "amount": 4.55,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "andrei",
+      "store": "Supermercato Conad Moca Ivrea",
+      "receipt_items": [
+        {
+          "product_name": "Latte FR.INT. bott. 1l",
+          "price": 1.97,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "C.Insieme 0226",
+          "price": 2.55,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Sacchetto BIO Conad",
+          "price": 0.02,
+          "quantity": 1.0,
+          "unit": null
+        }
+      ]
+    },
+    {
       "id": 638,
       "date": "2026-11-28",
       "description": "Supermercato CONAD Ivrea — doc 2584-0031, 11:01. Via della Liberazione 1, Ivrea. Carta Insieme 0226****60. RT 99MEY054235. Plată 10.00 contanti, resto 5.45. Cassa 002.",
@@ -9029,15 +9125,39 @@
   ],
   "ore_lucrate": [
     {
+      "date": "2026-12-01",
+      "santier": "Pre-Saint-Didier, Cond Les Ancolies",
+      "ora_start": "06:30",
+      "ora_end": "18:30",
+      "ore_efective": 12.0,
+      "mezzo": "FISSO-613",
+      "ore_normal": 8.0,
+      "ore_guida": 2.5,
+      "ore_extra": 1.5,
+      "colegi": "Giulio, Aldo, Florin"
+    },
+    {
+      "date": "2026-11-30",
+      "santier": "Saint-Christophe, Cond Sorreley",
+      "ora_start": "06:30",
+      "ora_end": "19:00",
+      "ore_efective": 12.0,
+      "mezzo": "IVECO",
+      "ore_normal": 8.0,
+      "ore_guida": 2.5,
+      "ore_extra": 1.5,
+      "colegi": "Leonardo"
+    },
+    {
       "date": "2026-11-27",
       "santier": "Saint-Christophe, Cond Sorreley",
       "ora_start": "06:30",
-      "ora_end": null,
-      "ore_efective": null,
+      "ora_end": "18:30",
+      "ore_efective": 11.5,
       "mezzo": "IVECO",
-      "ore_normal": null,
-      "ore_guida": null,
-      "ore_extra": null,
+      "ore_normal": 8.0,
+      "ore_guida": 2.5,
+      "ore_extra": 1.0,
       "colegi": "Leonardo"
     },
     {
@@ -10458,18 +10578,18 @@
     }
   ],
   "db_stats": {
-    "expenses": 579,
-    "expenses_total": 10705.39,
-    "ore_lucrate": 119,
-    "ore_total": 1186.7,
+    "expenses": 582,
+    "expenses_total": 10724.86,
+    "ore_lucrate": 121,
+    "ore_total": 1222.2,
     "pending": 0,
     "speza_offers": 1444
   },
   "db": {
-    "expenses": 579,
-    "expenses_total": 10705.39,
-    "ore_lucrate": 119,
-    "ore_total": 1186.7,
+    "expenses": 582,
+    "expenses_total": 10724.86,
+    "ore_lucrate": 121,
+    "ore_total": 1222.2,
     "pending": 0,
     "speza_offers": 1444
   },
@@ -10490,7 +10610,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-11-28T11:28:24.380917"
+    "last_activity": "2026-12-03T05:35:15.945928"
   },
   "backup": {
     "last_backup": "—",
@@ -10540,5 +10660,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-11-28T11:28:24.380960"
+  "lastUpdate": "2026-12-03T05:35:15.945964"
 }
