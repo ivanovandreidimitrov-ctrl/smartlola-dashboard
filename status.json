@@ -9125,6 +9125,18 @@
   ],
   "ore_lucrate": [
     {
+      "date": "2026-12-05",
+      "santier": "Challand-Saint-Anselme, Cond Dames de Challand",
+      "ora_start": "06:30",
+      "ora_end": "13:30",
+      "ore_efective": 7.0,
+      "mezzo": "3 POSTI - 645",
+      "ore_normal": 4.5,
+      "ore_guida": 2.5,
+      "ore_extra": 0.0,
+      "colegi": "Godwin, Tahiru"
+    },
+    {
       "date": "2026-12-03",
       "santier": "??? (de completat)",
       "ora_start": "06:30",
@@ -10604,16 +10616,16 @@
   "db_stats": {
     "expenses": 582,
     "expenses_total": 10724.86,
-    "ore_lucrate": 123,
-    "ore_total": 1246.2,
+    "ore_lucrate": 124,
+    "ore_total": 1253.2,
     "pending": 0,
     "speza_offers": 1444
   },
   "db": {
     "expenses": 582,
     "expenses_total": 10724.86,
-    "ore_lucrate": 123,
-    "ore_total": 1246.2,
+    "ore_lucrate": 124,
+    "ore_total": 1253.2,
     "pending": 0,
     "speza_offers": 1444
   },
@@ -10634,7 +10646,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-04T13:40:32.524278"
+    "last_activity": "2026-12-07T00:10:09.021304"
   },
   "backup": {
     "last_backup": "—",
@@ -10684,5 +10696,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-04T13:40:32.524316"
+  "lastUpdate": "2026-12-07T00:10:09.021343"
 }
