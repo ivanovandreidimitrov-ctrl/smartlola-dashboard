@@ -9125,6 +9125,18 @@
   ],
   "ore_lucrate": [
     {
+      "date": "2026-12-07",
+      "santier": "Valtournenche, Cond Petit Mont Fleury",
+      "ora_start": "06:30",
+      "ora_end": "17:30",
+      "ore_efective": 10.5,
+      "mezzo": "FISSO-613",
+      "ore_normal": 8.0,
+      "ore_guida": 2.5,
+      "ore_extra": 0.0,
+      "colegi": "Godwin"
+    },
+    {
       "date": "2026-12-05",
       "santier": "Challand-Saint-Anselme, Cond Dames de Challand",
       "ora_start": "06:30",
@@ -10616,16 +10628,16 @@
   "db_stats": {
     "expenses": 582,
     "expenses_total": 10724.86,
-    "ore_lucrate": 124,
-    "ore_total": 1253.2,
+    "ore_lucrate": 125,
+    "ore_total": 1263.7,
     "pending": 0,
     "speza_offers": 1444
   },
   "db": {
     "expenses": 582,
     "expenses_total": 10724.86,
-    "ore_lucrate": 124,
-    "ore_total": 1253.2,
+    "ore_lucrate": 125,
+    "ore_total": 1263.7,
     "pending": 0,
     "speza_offers": 1444
   },
@@ -10646,7 +10658,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-07T00:10:09.021304"
+    "last_activity": "2026-12-07T21:44:05.072549"
   },
   "backup": {
     "last_backup": "—",
@@ -10696,5 +10708,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-07T00:10:09.021343"
+  "lastUpdate": "2026-12-07T21:44:05.072608"
 }
