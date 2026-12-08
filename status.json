@@ -1,6 +1,26 @@
 {
   "expenses": [
     {
+      "id": 643,
+      "date": "2026-12-07",
+      "description": "Doc 1368-0598 19:16 | Fro/gr.sar.zuc.can, panettone, calve, pesto, piselli, paella, linguine, pomodori, acqua, zucchine, olive, set ciotele",
+      "amount": 44.11,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "andrei",
+      "store": "Lidl Ivrea"
+    },
+    {
+      "id": 642,
+      "date": "2026-12-04",
+      "description": "Doc 0463-0150 19:26 | 18 articole (carta igienica, polenghi, latte, formaggi, costine, tagilatelle, uov, mele, noci, banane...)",
+      "amount": 43.67,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "andrei",
+      "store": "Tigros Ivrea"
+    },
+    {
       "id": 640,
       "date": "2026-12-01",
       "description": "Doc 2829-0263 | Yog Fragola, Zenzero, Pomodori, Prosciutto Cotto, Uova, Sacch Ortofr",
@@ -10626,16 +10646,16 @@
     }
   ],
   "db_stats": {
-    "expenses": 582,
-    "expenses_total": 10724.86,
+    "expenses": 584,
+    "expenses_total": 10812.64,
     "ore_lucrate": 125,
     "ore_total": 1263.7,
     "pending": 0,
     "speza_offers": 1444
   },
   "db": {
-    "expenses": 582,
-    "expenses_total": 10724.86,
+    "expenses": 584,
+    "expenses_total": 10812.64,
     "ore_lucrate": 125,
     "ore_total": 1263.7,
     "pending": 0,
@@ -10658,7 +10678,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-07T21:44:05.072549"
+    "last_activity": "2026-12-08T12:53:50.945021"
   },
   "backup": {
     "last_backup": "—",
@@ -10708,5 +10728,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-07T21:44:05.072608"
+  "lastUpdate": "2026-12-08T12:53:50.945079"
 }
