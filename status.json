@@ -1,6 +1,90 @@
 {
   "expenses": [
     {
+      "id": 644,
+      "date": "2026-12-09",
+      "description": "Doc 0473-0137 19:01 | 12 articole (ananas, carta, latte, olio, cocco, shopper...)",
+      "amount": 24.32,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "andrei",
+      "store": "Tigros Ivrea",
+      "receipt_items": [
+        {
+          "product_name": "Prima Ananas LT 1.5",
+          "price": 1.25,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Prima Carta Igienica",
+          "price": 1.69,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Prima Banana Assign",
+          "price": 2.19,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Prima A Fet Ind",
+          "price": 3.49,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Tigros Latte Fres In",
+          "price": 1.59,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Lito Sesto Dit Gira",
+          "price": 4.49,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Tigros Olio Fruttato",
+          "price": 4.99,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Prima Olio Fruttato",
+          "price": 2.25,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Kinder Pingui Ciocco 2x",
+          "price": 2.42,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Sconto Valore",
+          "price": -0.9,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Sconto Valore",
+          "price": -0.9,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Shopper Casse Self 1",
+          "price": 0.2,
+          "quantity": 1.0,
+          "unit": null
+        }
+      ]
+    },
+    {
       "id": 643,
       "date": "2026-12-07",
       "description": "Doc 1368-0598 19:16 | Fro/gr.sar.zuc.can, panettone, calve, pesto, piselli, paella, linguine, pomodori, acqua, zucchine, olive, set ciotele",
@@ -10646,16 +10730,16 @@
     }
   ],
   "db_stats": {
-    "expenses": 584,
-    "expenses_total": 10812.64,
+    "expenses": 585,
+    "expenses_total": 10836.96,
     "ore_lucrate": 125,
     "ore_total": 1263.7,
     "pending": 0,
     "speza_offers": 1444
   },
   "db": {
-    "expenses": 584,
-    "expenses_total": 10812.64,
+    "expenses": 585,
+    "expenses_total": 10836.96,
     "ore_lucrate": 125,
     "ore_total": 1263.7,
     "pending": 0,
@@ -10678,7 +10762,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-08T12:53:50.945021"
+    "last_activity": "2026-12-10T06:48:50.498162"
   },
   "backup": {
     "last_backup": "—",
@@ -10728,5 +10812,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-08T12:53:50.945079"
+  "lastUpdate": "2026-12-10T06:48:50.498200"
 }
