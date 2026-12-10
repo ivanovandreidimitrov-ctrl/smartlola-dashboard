@@ -358,6 +358,7 @@ function renderGuda() {
       <div class="expense-item" data-expense-idx="${idx}" onclick="openReceiptDetail(${idx})">
         <div class="expense-left">
           <div class="expense-desc">${escapeHtml(e.description || '')}</div>
+          ${e.receipt_items && e.receipt_items.length ? `<div class="expense-items-preview">${e.receipt_items.map(it => `<span class="expense-item-chip">${escapeHtml(it.product_name || '')}${it.quantity && it.quantity !== 1 ? ' ×'+it.quantity : ''}${it.price != null ? ' €'+Number(it.price).toFixed(2) : ''}</span>`).join('')}</div>` : ''}
           <div class="expense-meta">
             <span class="expense-date">${dayMonth}</span>
             ${store ? `<span class="expense-store">${escapeHtml(store)}</span>` : ''}

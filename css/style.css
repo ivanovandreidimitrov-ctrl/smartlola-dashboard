@@ -159,6 +159,8 @@ body {
 }
 .expense-left { flex: 1; min-width: 0; }
 .expense-desc { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.expense-items-preview { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.expense-item-chip { font-size: 10px; color: var(--text-dim); background: var(--bg-elev); border-radius: 4px; padding: 1px 5px; white-space: nowrap; }
 .expense-meta { font-size: 11px; color: var(--text-dim); margin-top: 3px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .expense-date { font-weight: 600; color: var(--text-dim); }
 .expense-store {
