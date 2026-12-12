@@ -1,6 +1,96 @@
 {
   "expenses": [
     {
+      "id": 645,
+      "date": "2026-12-12",
+      "description": "POS-PAYPAL *VERY MOBILE Milano",
+      "amount": -6.99,
+      "category": "Servizi",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Paypal"
+    },
+    {
+      "id": 648,
+      "date": "2026-12-11",
+      "description": "POS-TIGROS SPA Ivrea",
+      "amount": -59.62,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Tigros"
+    },
+    {
+      "id": 647,
+      "date": "2026-12-11",
+      "description": "POS-TIGROS SPA Ivrea",
+      "amount": -2.99,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Tigros"
+    },
+    {
+      "id": 646,
+      "date": "2026-12-11",
+      "description": "POS-IN'S MERCATO SPA CDC 4 Ivrea",
+      "amount": -8.81,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "In'S Mercato"
+    },
+    {
+      "id": 651,
+      "date": "2026-12-10",
+      "description": "POS-DIPIU' Torino",
+      "amount": -5.65,
+      "category": "Ristorazione",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": ""
+    },
+    {
+      "id": 650,
+      "date": "2026-12-10",
+      "description": "POS-IKEA COLLEGNO Collegno",
+      "amount": -2.0,
+      "category": "Casa",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Ikea"
+    },
+    {
+      "id": 649,
+      "date": "2026-12-10",
+      "description": "POS-LEROY MERLIN Collegno",
+      "amount": -37.96,
+      "category": "Casa",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Leroy Merlin"
+    },
+    {
+      "id": 654,
+      "date": "2026-12-09",
+      "description": "POS-SumUp *PIZZERIA Dell Torino",
+      "amount": -5.5,
+      "category": "Ristorazione",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": ""
+    },
+    {
+      "id": 652,
+      "date": "2026-12-09",
+      "description": "POS-TIGROS SPA Ivrea",
+      "amount": -16.33,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Tigros"
+    },
+    {
       "id": 644,
       "date": "2026-12-09",
       "description": "Doc 0473-0137 19:01 | 12 articole (ananas, carta, latte, olio, cocco, shopper...)",
@@ -85,6 +175,86 @@
       ]
     },
     {
+      "id": 660,
+      "date": "2026-12-08",
+      "description": "PAGAMENTO POS 10,95 EUR del 08.12.2026 PAGOPA-NEXI CARTA ****2575",
+      "amount": -10.95,
+      "category": "Casa",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Pagopa"
+    },
+    {
+      "id": 659,
+      "date": "2026-12-08",
+      "description": "PAGAMENTO POS 6,95 EUR del 08.12.2026 PAGOPA-NEXI CARTA ****2575",
+      "amount": -6.95,
+      "category": "Casa",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Pagopa"
+    },
+    {
+      "id": 658,
+      "date": "2026-12-08",
+      "description": "PAGAMENTO POS 109,88 EUR del 08.12.2026 PAGOPA-NEXI CARTA ****2575",
+      "amount": -109.88,
+      "category": "Casa",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Pagopa"
+    },
+    {
+      "id": 656,
+      "date": "2026-12-08",
+      "description": "PAGAMENTO POS 3,99 EUR del 08.12.2026 PAYPAL VERY MOBILE CARTA ****2575",
+      "amount": -3.99,
+      "category": "Servizi",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Paypal"
+    },
+    {
+      "id": 655,
+      "date": "2026-12-08",
+      "description": "PAGAMENTO POS 2,19 EUR del 08.12.2026 (ITA) CARTA ****2575",
+      "amount": -2.19,
+      "category": "Spese",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": ""
+    },
+    {
+      "id": 663,
+      "date": "2026-12-07",
+      "description": "Bonif. v/fav. RIF:233912511 ORD. CASSA EDILE DI TORINO Liquidazione Sussidi",
+      "amount": 500.0,
+      "category": "entrate",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": ""
+    },
+    {
+      "id": 662,
+      "date": "2026-12-07",
+      "description": "PAGAMENTO POS 5,70 EUR del 07.12.2026 CONAD SUPERMERCATO CARTA 926708320",
+      "amount": -5.7,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Conad"
+    },
+    {
+      "id": 661,
+      "date": "2026-12-07",
+      "description": "PAGAMENTO POS 56,63 EUR del 07.12.2026 TIGROS SPA CARTA 926708321",
+      "amount": -56.63,
+      "category": "Alimentari",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": "Tigros"
+    },
+    {
       "id": 643,
       "date": "2026-12-07",
       "description": "Doc 1368-0598 19:16 | Fro/gr.sar.zuc.can, panettone, calve, pesto, piselli, paella, linguine, pomodori, acqua, zucchine, olive, set ciotele",
@@ -92,7 +262,81 @@
       "category": "Alimentari",
       "split": "personal",
       "source": "andrei",
-      "store": "Lidl Ivrea"
+      "store": "Lidl Ivrea",
+      "receipt_items": [
+        {
+          "product_name": "Fro/gr.sar.zuc.can",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Panettone",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Calve",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Pesto",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Piselli",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Paella",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Linguine",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Pomodori",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Acqua",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Zucchine",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Olive",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Set Ciotele",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        }
+      ]
     },
     {
       "id": 642,
@@ -102,7 +346,127 @@
       "category": "Alimentari",
       "split": "personal",
       "source": "andrei",
-      "store": "Tigros Ivrea"
+      "store": "Tigros Ivrea",
+      "receipt_items": [
+        {
+          "product_name": "Carta Igienica",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Polenghi",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Latte",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Formaggi vari",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Costine",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Tagliatelle",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Uova",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Mele",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Noci",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Banane",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        },
+        {
+          "product_name": "Altro",
+          "price": null,
+          "quantity": 1.0,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": 664,
+      "date": "2026-12-01",
+      "description": "Addebito canone conto corrente",
+      "amount": -2.0,
+      "category": "Banca",
+      "split": "personal",
+      "source": "mediobanca",
+      "store": ""
     },
     {
       "id": 640,
@@ -10730,16 +11094,16 @@
     }
   ],
   "db_stats": {
-    "expenses": 585,
-    "expenses_total": 10836.96,
+    "expenses": 603,
+    "expenses_total": 10992.82,
     "ore_lucrate": 125,
     "ore_total": 1263.7,
     "pending": 0,
     "speza_offers": 1444
   },
   "db": {
-    "expenses": 585,
-    "expenses_total": 10836.96,
+    "expenses": 603,
+    "expenses_total": 10992.82,
     "ore_lucrate": 125,
     "ore_total": 1263.7,
     "pending": 0,
@@ -10762,7 +11126,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-10T06:48:50.498162"
+    "last_activity": "2026-12-12T18:12:40.364455"
   },
   "backup": {
     "last_backup": "—",
@@ -10812,5 +11176,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-10T06:48:50.498200"
+  "lastUpdate": "2026-12-12T18:12:40.364524"
 }
