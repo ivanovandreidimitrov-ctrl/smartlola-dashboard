@@ -9593,6 +9593,30 @@
   ],
   "ore_lucrate": [
     {
+      "date": "2026-12-15",
+      "santier": "Valtournenche / Cond Petit Mont Fleury",
+      "ora_start": "06:30",
+      "ora_end": "15:30",
+      "ore_efective": 8.0,
+      "mezzo": "FISSO-613",
+      "ore_normal": 5.5,
+      "ore_guida": 2.5,
+      "ore_extra": 0.0,
+      "colegi": ""
+    },
+    {
+      "date": "2026-12-14",
+      "santier": "Valtournenche / Cond Petit Mont Fleury",
+      "ora_start": "06:30",
+      "ora_end": "15:30",
+      "ore_efective": 8.0,
+      "mezzo": "FISSO-613",
+      "ore_normal": 5.5,
+      "ore_guida": 2.5,
+      "ore_extra": 0.0,
+      "colegi": ""
+    },
+    {
       "date": "2026-12-07",
       "santier": "Valtournenche, Cond Petit Mont Fleury",
       "ora_start": "06:30",
@@ -11096,16 +11120,16 @@
   "db_stats": {
     "expenses": 603,
     "expenses_total": 10992.82,
-    "ore_lucrate": 125,
-    "ore_total": 1263.7,
+    "ore_lucrate": 127,
+    "ore_total": 1279.7,
     "pending": 0,
     "speza_offers": 1461
   },
   "db": {
     "expenses": 603,
     "expenses_total": 10992.82,
-    "ore_lucrate": 125,
-    "ore_total": 1263.7,
+    "ore_lucrate": 127,
+    "ore_total": 1279.7,
     "pending": 0,
     "speza_offers": 1461
   },
@@ -11126,7 +11150,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-15T00:49:08.220539"
+    "last_activity": "2026-12-15T06:49:11.233824"
   },
   "backup": {
     "last_backup": "—",
@@ -11176,5 +11200,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-15T00:49:08.220576"
+  "lastUpdate": "2026-12-15T06:49:11.233886"
 }
