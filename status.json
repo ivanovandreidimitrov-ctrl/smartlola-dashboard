@@ -11135,25 +11135,25 @@
   },
   "system_health": {
     "gateway": "up",
-    "model": "mistral-large-4 Cloud",
-    "wifi": "D-Link DWA-125",
-    "wifi_adapter": "D-Link DWA-125",
-    "dns": "8.8.8.8 / 8.8.4.4",
+    "model": "deepseek-v4.1-flash Cloud",
+    "wifi": "Ethernet 4 (USB tethering)",
+    "wifi_adapter": "Ethernet 4 (USB tethering)",
+    "dns": "10.163.103.107",
     "whatsapp": "active",
-    "ollama": "local"
+    "ollama": "cloud + fallback OCI"
   },
   "system": {
-    "model": "mistral-large-4 Cloud",
-    "version": "OpenClaw 2026.7.1",
+    "model": "deepseek-v4.1-flash Cloud",
+    "version": "OpenClaw 2026.12.16",
     "platform": "Windows 10",
     "node": "DESKTOP-IOHKTKV"
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-18T22:20:51.677752"
+    "last_activity": "2026-12-19T23:45:21.134256"
   },
   "backup": {
-    "last_backup": "—",
+    "last_backup": "2026-12-19 01:00",
     "next_backup": "02:00 RO"
   },
   "agents": [
@@ -11162,28 +11162,28 @@
       "emoji": "🧭",
       "role": "Coordonare",
       "active": true,
-      "model": "mistral-large-4 Cloud"
+      "model": "deepseek-v4.1-flash Cloud"
     },
     {
       "name": "Guda",
       "emoji": "💰",
       "role": "Finanțe",
       "active": true,
-      "model": "mistral-large-4 Cloud"
+      "model": "deepseek-v4.1-flash Cloud"
     },
     {
       "name": "Atlas",
       "emoji": "🏗",
       "role": "Lucrări",
       "active": true,
-      "model": "mistral-large-4 Cloud"
+      "model": "deepseek-v4.1-flash Cloud"
     },
     {
       "name": "Spesa",
       "emoji": "🛒",
       "role": "Oferte & Cumpărături",
       "active": true,
-      "model": "mistral-large-4 Cloud"
+      "model": "deepseek-v4.1-flash Cloud"
     },
     {
       "name": "Echo",
@@ -11200,5 +11200,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-18T22:20:51.677813"
+  "lastUpdate": "2026-12-19T23:45:21.134336"
 }
