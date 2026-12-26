@@ -8,7 +8,107 @@
       "category": "alimente",
       "split": "shared",
       "source": "andrei",
-      "store": "Tigros Ivrea (TO)"
+      "store": "Tigros Ivrea (TO)",
+      "receipt_items": [
+        {
+          "product_name": "ROTOLO CARTA",
+          "price": 1.49,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.49
+        },
+        {
+          "product_name": "ROTOLO CARTA",
+          "price": 1.49,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.49
+        },
+        {
+          "product_name": "PRIMIA ANANAS LT.1",
+          "price": 1.69,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.69
+        },
+        {
+          "product_name": "POGGIO VIGNETI CHIA",
+          "price": 2.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.99
+        },
+        {
+          "product_name": "POGGIO VIGNETI CHIA",
+          "price": 2.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.99
+        },
+        {
+          "product_name": "SET / PEZ VALORE",
+          "price": -1.98,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": -1.98
+        },
+        {
+          "product_name": "LEBOLLE SPUMANTE PI",
+          "price": 4.29,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.29
+        },
+        {
+          "product_name": "SCONTO VALORE",
+          "price": -1.3,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": -1.3
+        },
+        {
+          "product_name": "LEBOLLE SPUMANTE PI",
+          "price": 4.29,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.29
+        },
+        {
+          "product_name": "SCONTO VALORE",
+          "price": -1.3,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": -1.3
+        },
+        {
+          "product_name": "TIGROS LATTE FRES.IN",
+          "price": 1.09,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.09
+        },
+        {
+          "product_name": "PRIMIA ANANAS LT.1,5",
+          "price": 1.25,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.25
+        },
+        {
+          "product_name": "VVBIO AGLIO GR.150",
+          "price": 1.49,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.49
+        },
+        {
+          "product_name": "SHOPPER CASSE SELF 1 ARTICOLI 12",
+          "price": 0.2,
+          "quantity": 2.0,
+          "unit": "pz",
+          "unit_price": 0.1
+        }
+      ]
     },
     {
       "id": 692,
@@ -21,28 +121,28 @@
       "store": "D Più Maxi Di Samone (TO)",
       "receipt_items": [
         {
-          "product_name": "Retina monete",
+          "product_name": "RETINA MONETE ORO",
           "price": 0.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.99
         },
         {
-          "product_name": "Gianduotti",
+          "product_name": "GIANDUIOTTI RIPIENI NOCC",
           "price": 5.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 5.99
         },
         {
-          "product_name": "Pandoro pastissini",
+          "product_name": "PANDORO PASTISSERI",
           "price": 3.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 3.99
         },
         {
-          "product_name": "Tartufe classic",
+          "product_name": "TARTUFI CLASSICI CIOCCOLA",
           "price": 1.59,
           "quantity": 1.0,
           "unit": null,
@@ -58,7 +158,142 @@
       "category": "alimente",
       "split": "shared",
       "source": "andrei",
-      "store": "Tigros Ivrea (TO)"
+      "store": "Tigros Ivrea (TO)",
+      "receipt_items": [
+        {
+          "product_name": "PANE DI LATERZA COTT",
+          "price": 2.45,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.45
+        },
+        {
+          "product_name": "PANE A FETTE GRANO",
+          "price": 1.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.99
+        },
+        {
+          "product_name": "PRIMIA TAGLIATELLE",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "PRIMIA TAGLIATELLE",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "FETTINE DI COPPA",
+          "price": 3.93,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.93
+        },
+        {
+          "product_name": "FETTINE DI COPPA",
+          "price": 3.29,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.29
+        },
+        {
+          "product_name": "FETTINE DI COPPA",
+          "price": 3.84,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.84
+        },
+        {
+          "product_name": "LEBOLLE SPUMANTE PI",
+          "price": 4.29,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.29
+        },
+        {
+          "product_name": "SCONTO VALORE",
+          "price": -1.3,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": -1.3
+        },
+        {
+          "product_name": "PORRI",
+          "price": 1.35,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.35
+        },
+        {
+          "product_name": "SHOPPER BIO OF(60PER",
+          "price": 0.01,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.01
+        },
+        {
+          "product_name": "ANANAS",
+          "price": 3.0,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.0
+        },
+        {
+          "product_name": "SHOPPER BIO OF(60PER",
+          "price": 0.01,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.01
+        },
+        {
+          "product_name": "NOCI SGUSCIATE",
+          "price": 7.9,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 7.9
+        },
+        {
+          "product_name": "NOCI SGUSCIATE NOCCAT SATE",
+          "price": 7.9,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 7.9
+        },
+        {
+          "product_name": "NOCI BRASILIANE",
+          "price": 4.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.99
+        },
+        {
+          "product_name": "FICHI LERIDA GR.250",
+          "price": 2.79,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.79
+        },
+        {
+          "product_name": "DATTERI",
+          "price": 1.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.89
+        },
+        {
+          "product_name": "SHOPPER CASSE SELF",
+          "price": 0.3,
+          "quantity": 3.0,
+          "unit": "pz",
+          "unit_price": 0.1
+        }
+      ]
     },
     {
       "id": 695,
@@ -71,102 +306,102 @@
       "store": "Lidl Italia S.r.l. Ivrea (TO)",
       "receipt_items": [
         {
-          "product_name": "Acqua min. efferv.",
+          "product_name": "ACQUA MIN.EFFERV",
           "price": 5.22,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 5.22
+          "quantity": 18.0,
+          "unit": "pz",
+          "unit_price": 0.29
         },
         {
-          "product_name": "Acqua naturale",
+          "product_name": "ACQUA NATURALE",
           "price": 1.38,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 1.38
+          "quantity": 6.0,
+          "unit": "pz",
+          "unit_price": 0.23
         },
         {
-          "product_name": "Omino blu detergente liquido",
+          "product_name": "OMINO BIA DET LIQUID",
           "price": 9.49,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 9.49
         },
         {
-          "product_name": "Frollini cacao e nocc.",
+          "product_name": "FROLLINI CACAO NOCC",
           "price": 2.19,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.19
         },
         {
-          "product_name": "Frollini gr. sar. zuc. can.",
+          "product_name": "FROL.GR.SAR.ZUC.CAN",
           "price": 4.38,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 4.38
+          "quantity": 2.0,
+          "unit": "pz",
+          "unit_price": 2.19
         },
         {
-          "product_name": "Bartolla pesto genovese",
+          "product_name": "BARILLA PESTO GENOV",
           "price": 2.39,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.39
         },
         {
-          "product_name": "Calve maionese",
+          "product_name": "CALVE' MAIONESE",
           "price": 2.29,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.29
         },
         {
-          "product_name": "Olive kalam. denoccio",
+          "product_name": "OLIVE KALAM.DENOCCIO",
           "price": 2.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.99
         },
         {
-          "product_name": "Pomodori grappolo",
-          "price": 1.03,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 1.03
-        },
-        {
-          "product_name": "Cacch. ortofr. biograd.",
+          "product_name": "SACCH.ORTOFR.BIOGRAD",
           "price": 0.02,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 0.02
+          "quantity": 2.0,
+          "unit": "pz",
+          "unit_price": 0.01
         },
         {
-          "product_name": "Cetrio",
+          "product_name": "CETRIOLI",
           "price": 0.85,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 0.85
+          "quantity": 0.426,
+          "unit": "kg",
+          "unit_price": 1.99
         },
         {
-          "product_name": "Shopper biodegrad.",
+          "product_name": "SHOPPER BIODEGRAD",
           "price": 0.2,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 0.2
+          "quantity": 2.0,
+          "unit": "pz",
+          "unit_price": 0.1
         },
         {
-          "product_name": "Mazz. di rose/alstr.",
+          "product_name": "MAZZO DI ROSE/ALSTR",
           "price": 2.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.99
         },
         {
-          "product_name": "Cipollotto rosso",
+          "product_name": "CIPOLLOTTO ROSSO",
           "price": 2.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.99
+        },
+        {
+          "product_name": "POMODORI GRAPPOLO",
+          "price": 1.03,
+          "quantity": 0.382,
+          "unit": "kg",
+          "unit_price": 2.69
         }
       ]
     },
@@ -178,7 +413,51 @@
       "category": "alimente",
       "split": "shared",
       "source": "andrei",
-      "store": "Tigros Ivrea (TO)"
+      "store": "Tigros Ivrea (TO)",
+      "receipt_items": [
+        {
+          "product_name": "LEBOLLE SPUMANTE PI",
+          "price": 4.29,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.29
+        },
+        {
+          "product_name": "SCONTO VALORE",
+          "price": -1.3,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": -1.3
+        },
+        {
+          "product_name": "T.AW. PROSCIUTTO COT",
+          "price": 2.5,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.5
+        },
+        {
+          "product_name": "TIGROS LATTE FRES.IN",
+          "price": 1.09,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.09
+        },
+        {
+          "product_name": "TIGROS LATTE FRES.IN",
+          "price": 1.09,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.09
+        },
+        {
+          "product_name": "SHOPPER CASSE SELF 1",
+          "price": 0.1,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.1
+        }
+      ]
     },
     {
       "id": 680,
@@ -318,252 +597,252 @@
       "store": "Tigros Ivrea (TO)",
       "receipt_items": [
         {
-          "product_name": "Noriberica anell.to",
+          "product_name": "NORIBERICA ANELL.TO",
           "price": 2.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.99
         },
         {
-          "product_name": "Sconto valore",
+          "product_name": "SCONTO VALORE",
           "price": -0.5,
           "quantity": 1.0,
           "unit": null,
           "unit_price": -0.5
         },
         {
-          "product_name": "Orguel buun minestr",
+          "product_name": "OROGEL BUON MINESTR",
           "price": 3.29,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 3.29
         },
         {
-          "product_name": "Sconto valore",
+          "product_name": "SCONTO VALORE",
           "price": -1.39,
           "quantity": 1.0,
           "unit": null,
           "unit_price": -1.39
         },
         {
-          "product_name": "Marfrio frito misto",
+          "product_name": "MARFRIO FRITTO MIST",
           "price": 4.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 4.99
         },
         {
-          "product_name": "Sconto valore",
+          "product_name": "SCONTO VALORE",
           "price": -1.0,
           "quantity": 1.0,
           "unit": null,
           "unit_price": -1.0
         },
         {
-          "product_name": "Orguel buun minestr",
+          "product_name": "OROGEL BUON MINESTR",
           "price": 3.29,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 3.29
         },
         {
-          "product_name": "Sconto valore",
+          "product_name": "SCONTO VALORE",
           "price": -1.39,
           "quantity": 1.0,
           "unit": null,
           "unit_price": -1.39
         },
         {
-          "product_name": "Chianti DOCG cl.75",
+          "product_name": "CHIANTI DOCG CL.75",
           "price": 6.05,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 6.05
         },
         {
-          "product_name": "Sconto valore",
+          "product_name": "SCONTO VALORE",
           "price": -3.06,
           "quantity": 1.0,
           "unit": null,
           "unit_price": -3.06
         },
         {
-          "product_name": "Shopper casse standa",
+          "product_name": "SHOPPER CASSE STANDA",
           "price": 0.1,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.1
         },
         {
-          "product_name": "Shopper casse standa",
+          "product_name": "SHOPPER CASSE STANDA",
           "price": 0.1,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.1
         },
         {
-          "product_name": "Shopper casse standa",
+          "product_name": "SHOPPER CASSE STANDA",
           "price": 0.1,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.1
         },
         {
-          "product_name": "Noci sgusciate gr.50",
+          "product_name": "NOCI SGUSCIATE GR.50",
           "price": 5.49,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 5.49
         },
         {
-          "product_name": "Gorgonzola dolce DOP",
+          "product_name": "GORGONZOLA DOLCE DOP",
           "price": 3.58,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 3.58
         },
         {
-          "product_name": "T.AW. prosciutto cotto",
+          "product_name": "T.AW. PROSCIUTTO COT",
           "price": 2.5,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.5
         },
         {
-          "product_name": "Mele Gala sacchetto",
+          "product_name": "MELE GALA SACCHETTO",
           "price": 2.0,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.0
         },
         {
-          "product_name": "Mele Gala sacchetto",
+          "product_name": "MELE GALA SACCHETTO",
           "price": 2.0,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.0
         },
         {
-          "product_name": "Cotenne e piedini",
+          "product_name": "COTENNE E PIEDINI",
           "price": 1.93,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.93
         },
         {
-          "product_name": "Farona in parti",
+          "product_name": "FARAONA IN PARTI",
           "price": 7.56,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 7.56
         },
         {
-          "product_name": "Farona in parti",
+          "product_name": "FARAONA IN PARTI",
           "price": 6.9,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 6.9
         },
         {
-          "product_name": "Primi frollini gran",
+          "product_name": "PRIMIA FROLLINI GRAN",
           "price": 1.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.99
         },
         {
-          "product_name": "Lebolle spumante pi",
+          "product_name": "LEBOLLE SPUMANTE PI",
           "price": 4.29,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 4.29
         },
         {
-          "product_name": "Sconto valore",
+          "product_name": "SCONTO VALORE",
           "price": -1.3,
           "quantity": 1.0,
           "unit": null,
           "unit_price": -1.3
         },
         {
-          "product_name": "Patate dolci extra",
+          "product_name": "PATATE DOLCI EXTRA",
           "price": 1.9,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.9
         },
         {
-          "product_name": "Banane",
+          "product_name": "BANANE",
           "price": 0.93,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.93
         },
         {
-          "product_name": "Shopper bio di (6)oper",
+          "product_name": "SHOPPER BIO OF(60PER",
           "price": 0.01,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.01
         },
         {
-          "product_name": "Mele Gala sacchetto",
+          "product_name": "MELE GALA SACCHETTO",
           "price": 2.0,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.0
         },
         {
-          "product_name": "Primi excellence 3 i",
+          "product_name": "PRIL EXCELLENCE 3",
           "price": 17.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 17.99
         },
         {
-          "product_name": "Sconto valore",
+          "product_name": "SCONTO VALORE",
           "price": -8.09,
           "quantity": 1.0,
           "unit": null,
           "unit_price": -8.09
         },
         {
-          "product_name": "Multi doppio concent",
+          "product_name": "MUTTI DOPPIO CONCENT",
           "price": 1.85,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.85
         },
         {
-          "product_name": "Carote conf.",
+          "product_name": "CAROTE CONF",
           "price": 1.0,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.0
         },
         {
-          "product_name": "Melanzane",
+          "product_name": "MELANZANE",
           "price": 3.57,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 3.57
         },
         {
-          "product_name": "Shopper bio di (6)oper",
+          "product_name": "SHOPPER BIO OF(60PER",
           "price": 0.01,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.01
         },
         {
-          "product_name": "Prima ananas lt.1",
+          "product_name": "PRIMIA ANANAS LT.1",
           "price": 1.69,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.69
         },
         {
-          "product_name": "Primi tonno olio ol.",
+          "product_name": "PRIMIA TONNO OLIO OL",
           "price": 4.99,
           "quantity": 1.0,
           "unit": null,
@@ -611,81 +890,74 @@
       "store": "iN's mercato Banchette",
       "receipt_items": [
         {
-          "product_name": "Shopper bio IN's max",
+          "product_name": "SHOPPER BIO IN'S MAX",
           "price": 0.15,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.15
         },
         {
-          "product_name": "Tachino ossobuchi (0,535 kg x 4,99)",
+          "product_name": "TACCHINO OSSOBUCHI TO HO",
           "price": 2.67,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 2.67
+          "quantity": 0.535,
+          "unit": "kg",
+          "unit_price": 4.99
         },
         {
-          "product_name": "Tachino ossobuchi (x 4,99/kg)",
+          "product_name": "TCCO TCUCHI TACCHINO OSSOBUCHI",
           "price": 2.97,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 2.97
+          "quantity": 0.595,
+          "unit": "kg",
+          "unit_price": 4.99
         },
         {
-          "product_name": "Tachino ossobuchi (x 4,99/kg)",
+          "product_name": "TACCHINO OSSOBUCHI",
           "price": 3.01,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 3.01
+          "quantity": 0.603,
+          "unit": "kg",
+          "unit_price": 4.99
         },
         {
-          "product_name": "Pollo sovracosce ita",
+          "product_name": "POLLO SOVRACOSCE ITAlooto10%",
           "price": 4.86,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 4.86
+          "quantity": 0.936,
+          "unit": "kg",
+          "unit_price": 5.19
         },
         {
-          "product_name": "Pomodoro oblungo",
+          "product_name": "POMODORO OBLUNGO",
           "price": 2.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.99
         },
         {
-          "product_name": "Prosecco doc spumante",
+          "product_name": "PROSECCO DOC SPUMAN",
           "price": 2.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.99
         },
         {
-          "product_name": "Zucchine verdi (0,716 kg x 2,49)",
+          "product_name": "ZUCCHINE VERDI",
           "price": 1.78,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 1.78
+          "quantity": 0.716,
+          "unit": "kg",
+          "unit_price": 2.49
         },
         {
-          "product_name": "Sacchette ortofrutta",
+          "product_name": "SACCHETTO ORTOFRUTTA",
           "price": 0.01,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 0.01
         },
         {
-          "product_name": "Cornetto albocca (2 x 0,69)",
+          "product_name": "CORNETTO ALBICOCCA",
           "price": 1.38,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 1.38
-        },
-        {
-          "product_name": "Shopper bio IN's max (al doilea, inclus in 0,15)",
-          "price": 0.0,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 0.0
+          "quantity": 2.0,
+          "unit": "pz",
+          "unit_price": 0.69
         }
       ]
     },
@@ -789,7 +1061,191 @@
       "category": "alimente",
       "split": "shared",
       "source": "andrei",
-      "store": "Tigros Ivrea (TO)"
+      "store": "Tigros Ivrea (TO)",
+      "receipt_items": [
+        {
+          "product_name": "TIGROS LATTE FRES.IN",
+          "price": 1.09,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.09
+        },
+        {
+          "product_name": "TIGROS LATTE FRES.IN",
+          "price": 1.09,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.09
+        },
+        {
+          "product_name": "SALAMETTO TIGROS",
+          "price": 2.36,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.36
+        },
+        {
+          "product_name": "SALAMETTO TIGROS",
+          "price": 2.24,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.24
+        },
+        {
+          "product_name": "PRIMIA FAGIOLINI FIN",
+          "price": 1.95,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.95
+        },
+        {
+          "product_name": "PRIMIA SPINACI FOGLI",
+          "price": 1.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.99
+        },
+        {
+          "product_name": "RICOTTA DI PURA CAP",
+          "price": 3.62,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.62
+        },
+        {
+          "product_name": "FORMAGGIO RESEGONE",
+          "price": 2.7,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.7
+        },
+        {
+          "product_name": "FORMAGGIO BAITA GR.3",
+          "price": 3.77,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.77
+        },
+        {
+          "product_name": "FUSI D ALA DI POLLO",
+          "price": 2.06,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.06
+        },
+        {
+          "product_name": "FUSI D ALA DI POLLO",
+          "price": 2.14,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.14
+        },
+        {
+          "product_name": "FUSI D ALA DI POLLO",
+          "price": 2.23,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.23
+        },
+        {
+          "product_name": "POLENGHI SUCCO DI LI",
+          "price": 3.59,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.59
+        },
+        {
+          "product_name": "CARCIOFI INTERI ALL",
+          "price": 2.51,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.51
+        },
+        {
+          "product_name": "COPPA DI TESTA IN",
+          "price": 4.44,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.44
+        },
+        {
+          "product_name": "POMODORO TONDO",
+          "price": 1.35,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.35
+        },
+        {
+          "product_name": "SHOPPER BIO OF(60PER",
+          "price": 0.01,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.01
+        },
+        {
+          "product_name": "SALSICCIA DISUINO AT",
+          "price": 4.11,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.11
+        },
+        {
+          "product_name": "SALSICCIA DISUINO AT",
+          "price": 4.03,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.03
+        },
+        {
+          "product_name": "SEA KING SALMONE 20",
+          "price": 6.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 6.99
+        },
+        {
+          "product_name": "SCONTO VALORE",
+          "price": -4.0,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": -4.0
+        },
+        {
+          "product_name": "BARBABIETOLE ROSSE",
+          "price": 1.0,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.0
+        },
+        {
+          "product_name": "CACHI VASSOIO",
+          "price": 2.37,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.37
+        },
+        {
+          "product_name": "PRIMIA BOBINA ASCIUG",
+          "price": 3.49,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.49
+        },
+        {
+          "product_name": "PRIMIA CARTA IGIENIC",
+          "price": 2.19,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.19
+        },
+        {
+          "product_name": "SHOPPER CASSE SELF 1",
+          "price": 0.3,
+          "quantity": 3.0,
+          "unit": "pz",
+          "unit_price": 0.1
+        }
+      ]
     },
     {
       "id": 668,
@@ -918,21 +1374,21 @@
       "store": "Tigros Ivrea (TO)",
       "receipt_items": [
         {
-          "product_name": "Porcetta montagna",
+          "product_name": "PORCHETTA MONTAGNA",
           "price": 4.44,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 4.44
         },
         {
-          "product_name": "Noci brasiliane",
+          "product_name": "NOCI BRASILIANE",
           "price": 4.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 4.99
         },
         {
-          "product_name": "Pistacchi gr.350",
+          "product_name": "PISTACCHI GR.350",
           "price": 6.9,
           "quantity": 1.0,
           "unit": null,
@@ -1707,116 +2163,116 @@
       "store": "Lidl Italia S.r.l. Ivrea (TO)",
       "receipt_items": [
         {
-          "product_name": "Acqua min. efferv.",
+          "product_name": "ACQUA MIN.EFFERV",
           "price": 3.24,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 3.24
+          "quantity": 12.0,
+          "unit": "pz",
+          "unit_price": 0.27
         },
         {
-          "product_name": "Macinato bovino/suino",
+          "product_name": "MACINATO BOVINO/SUIN",
           "price": 6.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 6.99
         },
         {
-          "product_name": "Kefir XXL",
+          "product_name": "KEFIR XXL",
           "price": 2.97,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 2.97
+          "quantity": 3.0,
+          "unit": "pz",
+          "unit_price": 0.99
         },
         {
-          "product_name": "Yogurt da bere fragola",
+          "product_name": "YOG.DA BERE FRAGOLA",
           "price": 1.49,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.49
         },
         {
-          "product_name": "Latte fresco intero",
+          "product_name": "LATTE FRESCO INTERO",
           "price": 1.25,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.25
         },
         {
-          "product_name": "Birra Ichnusa",
+          "product_name": "BIRRA ICHNUSA",
           "price": 2.19,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.19
         },
         {
-          "product_name": "Shopper biodegradabile",
+          "product_name": "SHOPPER BIODEGRAD",
           "price": 0.3,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 0.3
+          "quantity": 3.0,
+          "unit": "pz",
+          "unit_price": 0.1
         },
         {
-          "product_name": "Mortadella",
+          "product_name": "MORTADELLA",
           "price": 2.99,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 2.99
         },
         {
-          "product_name": "Salametto cacciatore",
+          "product_name": "SALAMETTO CACCIATORE",
           "price": 1.85,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.85
         },
         {
-          "product_name": "Pinot Chardonnay",
-          "price": 2.49,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 2.49
-        },
-        {
-          "product_name": "Salametto piccante",
+          "product_name": "SALAMETTO PICCANTE",
           "price": 1.89,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 1.89
         },
         {
-          "product_name": "Cipolle dorate",
+          "product_name": "CIPOLLE DORATE",
           "price": 1.07,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 1.07
+          "quantity": 0.898,
+          "unit": "kg",
+          "unit_price": 1.19
         },
         {
-          "product_name": "Sacch. ortofr. biograd.",
+          "product_name": "SACCH.ORTOFR.BIOGRAD",
           "price": 0.03,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 0.03
+          "quantity": 3.0,
+          "unit": "pz",
+          "unit_price": 0.01
         },
         {
-          "product_name": "Zucchine",
+          "product_name": "ZUCCHINE",
           "price": 0.73,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 0.73
+          "quantity": 0.41,
+          "unit": "kg",
+          "unit_price": 1.79
         },
         {
-          "product_name": "Pomodoro insalatato",
+          "product_name": "POMODORO INSALATARO",
           "price": 3.31,
           "quantity": 1.0,
           "unit": null,
           "unit_price": 3.31
         },
         {
-          "product_name": "Croissant albic. liev. mad.",
+          "product_name": "CROIS.ALBIC.LIEV.MAD",
           "price": 1.65,
+          "quantity": 3.0,
+          "unit": "pz",
+          "unit_price": 0.55
+        },
+        {
+          "product_name": "PINOT CHARDONNAY",
+          "price": 2.49,
           "quantity": 1.0,
           "unit": null,
-          "unit_price": 1.65
+          "unit_price": 2.49
         }
       ]
     },
@@ -12827,7 +13283,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-26T15:46:35.852946"
+    "last_activity": "2026-12-26T15:52:21.808394"
   },
   "backup": {
     "last_backup": "2026-12-26 01:00",
@@ -12877,5 +13333,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-26T15:46:35.852999"
+  "lastUpdate": "2026-12-26T15:52:21.808502"
 }
