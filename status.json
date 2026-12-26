@@ -1,6 +1,186 @@
 {
   "expenses": [
     {
+      "id": 693,
+      "date": "2026-12-24",
+      "description": "Bon foto Telegram 26.12, 24/12/2026 16:17, doc. 0496-0122; produsele nu au fost trecute (suma citita nu se potriveste)",
+      "amount": 18.68,
+      "category": "alimente",
+      "split": "shared",
+      "source": "andrei",
+      "store": "Tigros Ivrea (TO)"
+    },
+    {
+      "id": 692,
+      "date": "2026-12-24",
+      "description": "Bon foto Telegram 26.12, doc. 2925-0238; pe bon anul datei pare 2025, l-am pus 24.12.2026",
+      "amount": 12.56,
+      "category": "alimente",
+      "split": "shared",
+      "source": "andrei",
+      "store": "D Più Maxi Di Samone (TO)",
+      "receipt_items": [
+        {
+          "product_name": "Retina monete",
+          "price": 0.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.99
+        },
+        {
+          "product_name": "Gianduotti",
+          "price": 5.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 5.99
+        },
+        {
+          "product_name": "Pandoro pastissini",
+          "price": 3.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 3.99
+        },
+        {
+          "product_name": "Tartufe classic",
+          "price": 1.59,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.59
+        }
+      ]
+    },
+    {
+      "id": 691,
+      "date": "2026-12-23",
+      "description": "Bon foto Telegram 26.12, 23/12/2026 19:19, doc. 0490-0168",
+      "amount": 50.41,
+      "category": "alimente",
+      "split": "shared",
+      "source": "andrei",
+      "store": "Tigros Ivrea (TO)"
+    },
+    {
+      "id": 695,
+      "date": "2026-12-22",
+      "description": "Bon foto Telegram 26.12, 22-12-2026 19:39, doc. 2858-0293; include detergent Omino (9,49) nedespririt din alimente",
+      "amount": 38.41,
+      "category": "alimente",
+      "split": "shared",
+      "source": "andrei",
+      "store": "Lidl Italia S.r.l. Ivrea (TO)",
+      "receipt_items": [
+        {
+          "product_name": "Acqua min. efferv.",
+          "price": 5.22,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 5.22
+        },
+        {
+          "product_name": "Acqua naturale",
+          "price": 1.38,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.38
+        },
+        {
+          "product_name": "Omino blu detergente liquido",
+          "price": 9.49,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 9.49
+        },
+        {
+          "product_name": "Frollini cacao e nocc.",
+          "price": 2.19,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.19
+        },
+        {
+          "product_name": "Frollini gr. sar. zuc. can.",
+          "price": 4.38,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 4.38
+        },
+        {
+          "product_name": "Bartolla pesto genovese",
+          "price": 2.39,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.39
+        },
+        {
+          "product_name": "Calve maionese",
+          "price": 2.29,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.29
+        },
+        {
+          "product_name": "Olive kalam. denoccio",
+          "price": 2.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.99
+        },
+        {
+          "product_name": "Pomodori grappolo",
+          "price": 1.03,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.03
+        },
+        {
+          "product_name": "Cacch. ortofr. biograd.",
+          "price": 0.02,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.02
+        },
+        {
+          "product_name": "Cetrio",
+          "price": 0.85,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.85
+        },
+        {
+          "product_name": "Shopper biodegrad.",
+          "price": 0.2,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.2
+        },
+        {
+          "product_name": "Mazz. di rose/alstr.",
+          "price": 2.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.99
+        },
+        {
+          "product_name": "Cipollotto rosso",
+          "price": 2.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 2.99
+        }
+      ]
+    },
+    {
+      "id": 694,
+      "date": "2026-12-21",
+      "description": "Bon foto Telegram 26.12, 21/12/2026 19:07, doc. 0493-0118; produsele nu au fost trecute (suma citita 7,87)",
+      "amount": 7.77,
+      "category": "alimente",
+      "split": "shared",
+      "source": "andrei",
+      "store": "Tigros Ivrea (TO)"
+    },
+    {
       "id": 680,
       "date": "2026-12-21",
       "description": "Bon foto Telegram 25.12 (data bon 21/12/2026 09:38, RT 99MEY053578): latte microfiltrato 1,29; baguette 0,79; focaccia 1,79; focaccia 1,38",
@@ -34,25 +214,29 @@
           "product_name": "melanzane parmigiana",
           "price": 2.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.99
         },
         {
           "product_name": "burro panne italiane",
           "price": 1.85,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.85
         },
         {
           "product_name": "lasagne alla bolognese",
           "price": 4.99,
           "quantity": 2.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.5
         },
         {
           "product_name": "shopper bio",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         }
       ]
     },
@@ -80,31 +264,36 @@
           "product_name": "ACQUA MIN. EFFERV.",
           "price": 5.22,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 5.22
         },
         {
           "product_name": "LEVISSIMA MIN. NAT.",
           "price": 2.94,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.94
         },
         {
           "product_name": "Promo confezione",
           "price": -0.95,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -0.95
         },
         {
           "product_name": "LATTE FRESCO INTERO",
           "price": 1.25,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.25
         },
         {
           "product_name": "GUANCIALE CON TARTUFO",
           "price": 3.74,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.74
         }
       ]
     },
@@ -132,217 +321,253 @@
           "product_name": "Noriberica anell.to",
           "price": 2.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.99
         },
         {
           "product_name": "Sconto valore",
           "price": -0.5,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -0.5
         },
         {
           "product_name": "Orguel buun minestr",
           "price": 3.29,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.29
         },
         {
           "product_name": "Sconto valore",
           "price": -1.39,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -1.39
         },
         {
           "product_name": "Marfrio frito misto",
           "price": 4.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.99
         },
         {
           "product_name": "Sconto valore",
           "price": -1.0,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -1.0
         },
         {
           "product_name": "Orguel buun minestr",
           "price": 3.29,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.29
         },
         {
           "product_name": "Sconto valore",
           "price": -1.39,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -1.39
         },
         {
           "product_name": "Chianti DOCG cl.75",
           "price": 6.05,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 6.05
         },
         {
           "product_name": "Sconto valore",
           "price": -3.06,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -3.06
         },
         {
           "product_name": "Shopper casse standa",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         },
         {
           "product_name": "Shopper casse standa",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         },
         {
           "product_name": "Shopper casse standa",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         },
         {
           "product_name": "Noci sgusciate gr.50",
           "price": 5.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 5.49
         },
         {
           "product_name": "Gorgonzola dolce DOP",
           "price": 3.58,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.58
         },
         {
           "product_name": "T.AW. prosciutto cotto",
           "price": 2.5,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.5
         },
         {
           "product_name": "Mele Gala sacchetto",
           "price": 2.0,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.0
         },
         {
           "product_name": "Mele Gala sacchetto",
           "price": 2.0,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.0
         },
         {
           "product_name": "Cotenne e piedini",
           "price": 1.93,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.93
         },
         {
           "product_name": "Farona in parti",
           "price": 7.56,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 7.56
         },
         {
           "product_name": "Farona in parti",
           "price": 6.9,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 6.9
         },
         {
           "product_name": "Primi frollini gran",
           "price": 1.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.99
         },
         {
           "product_name": "Lebolle spumante pi",
           "price": 4.29,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.29
         },
         {
           "product_name": "Sconto valore",
           "price": -1.3,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -1.3
         },
         {
           "product_name": "Patate dolci extra",
           "price": 1.9,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.9
         },
         {
           "product_name": "Banane",
           "price": 0.93,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.93
         },
         {
           "product_name": "Shopper bio di (6)oper",
           "price": 0.01,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.01
         },
         {
           "product_name": "Mele Gala sacchetto",
           "price": 2.0,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.0
         },
         {
           "product_name": "Primi excellence 3 i",
           "price": 17.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 17.99
         },
         {
           "product_name": "Sconto valore",
           "price": -8.09,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -8.09
         },
         {
           "product_name": "Multi doppio concent",
           "price": 1.85,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.85
         },
         {
           "product_name": "Carote conf.",
           "price": 1.0,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.0
         },
         {
           "product_name": "Melanzane",
           "price": 3.57,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.57
         },
         {
           "product_name": "Shopper bio di (6)oper",
           "price": 0.01,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.01
         },
         {
           "product_name": "Prima ananas lt.1",
           "price": 1.69,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.69
         },
         {
           "product_name": "Primi tonno olio ol.",
           "price": 4.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.99
         }
       ]
     },
@@ -370,7 +595,8 @@
           "product_name": "PRODOTTI 10%",
           "price": 4.54,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.54
         }
       ]
     },
@@ -388,67 +614,78 @@
           "product_name": "Shopper bio IN's max",
           "price": 0.15,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.15
         },
         {
           "product_name": "Tachino ossobuchi (0,535 kg x 4,99)",
           "price": 2.67,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.67
         },
         {
           "product_name": "Tachino ossobuchi (x 4,99/kg)",
           "price": 2.97,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.97
         },
         {
           "product_name": "Tachino ossobuchi (x 4,99/kg)",
           "price": 3.01,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.01
         },
         {
           "product_name": "Pollo sovracosce ita",
           "price": 4.86,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.86
         },
         {
           "product_name": "Pomodoro oblungo",
           "price": 2.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.99
         },
         {
           "product_name": "Prosecco doc spumante",
           "price": 2.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.99
         },
         {
           "product_name": "Zucchine verdi (0,716 kg x 2,49)",
           "price": 1.78,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.78
         },
         {
           "product_name": "Sacchette ortofrutta",
           "price": 0.01,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.01
         },
         {
           "product_name": "Cornetto albocca (2 x 0,69)",
           "price": 1.38,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.38
         },
         {
           "product_name": "Shopper bio IN's max (al doilea, inclus in 0,15)",
           "price": 0.0,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.0
         }
       ]
     },
@@ -466,61 +703,71 @@
           "product_name": "BANANAS 0,738 kg x 0,98 EUR/kg",
           "price": 0.77,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.77
         },
         {
           "product_name": "SACH. ORTYFOR. BIODEGRAD",
           "price": 0.01,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.01
         },
         {
           "product_name": "SHOPPER BLODEGRAD.",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         },
         {
           "product_name": "SPECK TRANCICO",
           "price": 5.39,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 5.39
         },
         {
           "product_name": "PROSCIUTTO COTTO A.Q",
           "price": 1.55,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.55
         },
         {
           "product_name": "MUESLI FRUTTA E SEMI",
           "price": 3.79,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.79
         },
         {
           "product_name": "NETTARE PESCA",
           "price": 2.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.99
         },
         {
           "product_name": "FROL.GR.SAR.ZUC.CAN.",
           "price": 1.15,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.15
         },
         {
           "product_name": "BIRRA LAGER",
           "price": 2.19,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.19
         },
         {
           "product_name": "MORTADELLA",
           "price": 0.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.49
         }
       ]
     },
@@ -558,13 +805,15 @@
           "product_name": "CORTE ALLEGA LAMBR",
           "price": 3.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.99
         },
         {
           "product_name": "SCONTO - SCONTO VALORE",
           "price": -1.0,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -1.0
         }
       ]
     },
@@ -672,19 +921,22 @@
           "product_name": "Porcetta montagna",
           "price": 4.44,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.44
         },
         {
           "product_name": "Noci brasiliane",
           "price": 4.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.99
         },
         {
           "product_name": "Pistacchi gr.350",
           "price": 6.9,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 6.9
         }
       ]
     },
@@ -722,73 +974,85 @@
           "product_name": "Prima Ananas LT 1.5",
           "price": 1.25,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.25
         },
         {
           "product_name": "Prima Carta Igienica",
           "price": 1.69,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.69
         },
         {
           "product_name": "Prima Banana Assign",
           "price": 2.19,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.19
         },
         {
           "product_name": "Prima A Fet Ind",
           "price": 3.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.49
         },
         {
           "product_name": "Tigros Latte Fres In",
           "price": 1.59,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.59
         },
         {
           "product_name": "Lito Sesto Dit Gira",
           "price": 4.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.49
         },
         {
           "product_name": "Tigros Olio Fruttato",
           "price": 4.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.99
         },
         {
           "product_name": "Prima Olio Fruttato",
           "price": 2.25,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.25
         },
         {
           "product_name": "Kinder Pingui Ciocco 2x",
           "price": 2.42,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.42
         },
         {
           "product_name": "Sconto Valore",
           "price": -0.9,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -0.9
         },
         {
           "product_name": "Sconto Valore",
           "price": -0.9,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": -0.9
         },
         {
           "product_name": "Shopper Casse Self 1",
           "price": 0.2,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.2
         }
       ]
     },
@@ -896,73 +1160,85 @@
           "product_name": "Fro/gr.sar.zuc.can",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Panettone",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Calve",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Pesto",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Piselli",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Paella",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Linguine",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Pomodori",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Acqua",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Zucchine",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Olive",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Set Ciotele",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -980,79 +1256,92 @@
           "product_name": "FEGATI DI POLLO",
           "price": 1.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.99
         },
         {
           "product_name": "MELE GALA 65/75 CAT 1 KG",
           "price": 1.85,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.85
         },
         {
           "product_name": "SOVRACOSCE POLLO X3",
           "price": 2.26,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.26
         },
         {
           "product_name": "SOVRACOSCE POLLO X3",
           "price": 2.3,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.3
         },
         {
           "product_name": "OSSI DA BRODO BOVINO ADUL",
           "price": 0.66,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.66
         },
         {
           "product_name": "SHOPPER D PIU' BIODEGR",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         },
         {
           "product_name": "SHOPPER D PIU' BIODEGR",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         },
         {
           "product_name": "SOVRACOSCE POLLO X3",
           "price": 2.76,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.76
         },
         {
           "product_name": "POM. ALLUNGATI (0,153kg x 2,55 EUR/kg)",
           "price": 0.4,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.4
         },
         {
           "product_name": "SHOPPER ORTO ADD",
           "price": 0.01,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.01
         },
         {
           "product_name": "PIZZETTA MARGHERITA 120GR",
           "price": 1.39,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.39
         },
         {
           "product_name": "OSSI DA BRODO BOVINO ADUL",
           "price": 0.53,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.53
         },
         {
           "product_name": "CROISSANT AL BURRO ALBIC.",
           "price": 1.5,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.5
         }
       ]
     },
@@ -1070,109 +1359,127 @@
           "product_name": "Carta Igienica",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Polenghi",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Latte",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Formaggi vari",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Costine",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Tagliatelle",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Uova",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Mele",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Noci",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Banane",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Altro",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -1190,13 +1497,15 @@
           "product_name": "Pane arrusti",
           "price": 1.16,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.16
         },
         {
           "product_name": "Latte intero",
           "price": 2.05,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.05
         }
       ]
     },
@@ -1214,7 +1523,8 @@
           "product_name": "Aglio",
           "price": 1.45,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.45
         }
       ]
     },
@@ -1242,37 +1552,43 @@
           "product_name": "Yog. da Bere Fragola",
           "price": 1.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.49
         },
         {
           "product_name": "Zenzero 0.182kg",
           "price": 0.41,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.41
         },
         {
           "product_name": "Pomodori Grappolo",
           "price": 2.39,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.39
         },
         {
           "product_name": "Prosciutto Cotto",
           "price": 5.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 5.99
         },
         {
           "product_name": "Uova a Terra M 30PZ",
           "price": 3.18,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.18
         },
         {
           "product_name": "Sacch. Ortofr. Biograd",
           "price": 0.81,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.81
         }
       ]
     },
@@ -1290,7 +1606,8 @@
           "product_name": "Aglio 200 GR",
           "price": 1.45,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.45
         }
       ]
     },
@@ -1308,19 +1625,22 @@
           "product_name": "Latte FR.INT. bott. 1l",
           "price": 1.97,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.97
         },
         {
           "product_name": "C.Insieme 0226",
           "price": 2.55,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.55
         },
         {
           "product_name": "Sacchetto BIO Conad",
           "price": 0.02,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.02
         }
       ]
     },
@@ -1338,19 +1658,22 @@
           "product_name": "Latte FR.INT. bot.1L",
           "price": 1.97,
           "quantity": 1.0,
-          "unit": "L"
+          "unit": "L",
+          "unit_price": 1.97
         },
         {
           "product_name": "Patate dolci",
           "price": 2.56,
           "quantity": 1.0,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 2.56
         },
         {
           "product_name": "Sacchetto BIO CONAD",
           "price": 0.02,
           "quantity": 1.0,
-          "unit": "buc"
+          "unit": "buc",
+          "unit_price": 0.02
         }
       ]
     },
@@ -1368,7 +1691,8 @@
           "product_name": "PRODOTTI 4%",
           "price": 6.45,
           "quantity": 1.0,
-          "unit": "buc"
+          "unit": "buc",
+          "unit_price": 6.45
         }
       ]
     },
@@ -1386,97 +1710,113 @@
           "product_name": "Acqua min. efferv.",
           "price": 3.24,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.24
         },
         {
           "product_name": "Macinato bovino/suino",
           "price": 6.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 6.99
         },
         {
           "product_name": "Kefir XXL",
           "price": 2.97,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.97
         },
         {
           "product_name": "Yogurt da bere fragola",
           "price": 1.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.49
         },
         {
           "product_name": "Latte fresco intero",
           "price": 1.25,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.25
         },
         {
           "product_name": "Birra Ichnusa",
           "price": 2.19,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.19
         },
         {
           "product_name": "Shopper biodegradabile",
           "price": 0.3,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.3
         },
         {
           "product_name": "Mortadella",
           "price": 2.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.99
         },
         {
           "product_name": "Salametto cacciatore",
           "price": 1.85,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.85
         },
         {
           "product_name": "Pinot Chardonnay",
           "price": 2.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.49
         },
         {
           "product_name": "Salametto piccante",
           "price": 1.89,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.89
         },
         {
           "product_name": "Cipolle dorate",
           "price": 1.07,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.07
         },
         {
           "product_name": "Sacch. ortofr. biograd.",
           "price": 0.03,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.03
         },
         {
           "product_name": "Zucchine",
           "price": 0.73,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.73
         },
         {
           "product_name": "Pomodoro insalatato",
           "price": 3.31,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.31
         },
         {
           "product_name": "Croissant albic. liev. mad.",
           "price": 1.65,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.65
         }
       ]
     },
@@ -1494,19 +1834,22 @@
           "product_name": "Toma piemontese",
           "price": 4.21,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 4.21
         },
         {
           "product_name": "Formato risone g",
           "price": 2.98,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.98
         },
         {
           "product_name": "Shopper",
           "price": 0.1,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 0.1
         }
       ]
     },
@@ -1524,97 +1867,113 @@
           "product_name": "Acqua min. efferv.",
           "price": 3.24,
           "quantity": 12.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 0.27
         },
         {
           "product_name": "Macinato bovino/suino",
           "price": 6.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 6.99
         },
         {
           "product_name": "Kefir XXL",
           "price": 2.97,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.97
         },
         {
           "product_name": "Yog da bere fragola",
           "price": 1.49,
           "quantity": 3.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 0.5
         },
         {
           "product_name": "Latte fresco intero",
           "price": 1.25,
           "quantity": 4.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 0.31
         },
         {
           "product_name": "Birra Ichnusa",
           "price": 2.19,
           "quantity": 2.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 1.09
         },
         {
           "product_name": "Shopper biodegrad.",
           "price": 0.38,
           "quantity": 2.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 0.19
         },
         {
           "product_name": "Mortadella",
           "price": 2.99,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 2.99
         },
         {
           "product_name": "Salmetto caccatore",
           "price": 1.85,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.85
         },
         {
           "product_name": "Pinot chardonnay",
           "price": 2.49,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.49
         },
         {
           "product_name": "Salmetto piccante",
           "price": 1.89,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.89
         },
         {
           "product_name": "Cipolle dorate",
           "price": 1.07,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.07
         },
         {
           "product_name": "Sacco ortofr. biodegr. (0.898 kg x 1.19 EUR/kg)",
           "price": 0.83,
           "quantity": 0.898,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 0.92
         },
         {
           "product_name": "Zucchine (0.81 kg x 1.79 EUR/kg)",
           "price": 0.73,
           "quantity": 0.81,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 0.9
         },
         {
           "product_name": "Pomodoro insalato (1.136 kg x 2.99 EUR/kg)",
           "price": 3.31,
           "quantity": 1.136,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 2.91
         },
         {
           "product_name": "Crois. albic. liev. mad. (0.55 pz)",
           "price": 1.65,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 1.65
         }
       ]
     },
@@ -1632,103 +1991,120 @@
           "product_name": "Pane a fette grano",
           "price": 1.99,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 1.99
         },
         {
           "product_name": "Principe Carnaroli riso",
           "price": 2.19,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 2.19
         },
         {
           "product_name": "Prosciutto cotto",
           "price": 2.5,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 2.5
         },
         {
           "product_name": "Minestrone",
           "price": 2.79,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 2.79
         },
         {
           "product_name": "Frosta filetti di pesce",
           "price": 2.99,
           "quantity": 2.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 1.5
         },
         {
           "product_name": "Vidal doccia",
           "price": 1.99,
           "quantity": 2.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 0.99
         },
         {
           "product_name": "Shampoo Argan",
           "price": 2.07,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 2.07
         },
         {
           "product_name": "Latteria Cremoso",
           "price": 3.06,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 3.06
         },
         {
           "product_name": "Nashi",
           "price": 1.79,
           "quantity": 1.0,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 1.79
         },
         {
           "product_name": "Broccoletti",
           "price": 1.29,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 1.29
         },
         {
           "product_name": "Cachi",
           "price": 1.83,
           "quantity": 1.0,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 1.83
         },
         {
           "product_name": "Barilla pesto genovese",
           "price": 1.69,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 1.69
         },
         {
           "product_name": "Melanzane",
           "price": 3.39,
           "quantity": 1.0,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 3.39
         },
         {
           "product_name": "Cetrioli",
           "price": 1.42,
           "quantity": 1.0,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 1.42
         },
         {
           "product_name": "Finocchi",
           "price": 2.52,
           "quantity": 1.0,
-          "unit": "kg"
+          "unit": "kg",
+          "unit_price": 2.52
         },
         {
           "product_name": "Mele Gala sacchetto",
           "price": 0.5,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 0.5
         },
         {
           "product_name": "Borsa shopper self",
           "price": 0.5,
           "quantity": 1.0,
-          "unit": "pz"
+          "unit": "pz",
+          "unit_price": 0.5
         }
       ]
     },
@@ -1836,25 +2212,29 @@
           "product_name": "FROLLINO GRAN DISP.C",
           "price": 3.99,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.99
         },
         {
           "product_name": "PIZZA AL PROSCIUTTO",
           "price": 2.89,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 2.89
         },
         {
           "product_name": "PIZZA AL PROSCIUTTO",
           "price": 3.5,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 3.5
         },
         {
           "product_name": "BIRRA 11 PARELLELI B",
           "price": 1.23,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": 1.23
         }
       ]
     },
@@ -1902,49 +2282,57 @@
           "product_name": "Pita x3",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Mele fuji 0.608kg",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Banane 0.894kg",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Latte fresco",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Wafer vaniglia",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Kefir bianco",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Prosciutto cotto",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Shopper",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2002,25 +2390,29 @@
           "product_name": "Muraturi varza",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Icre sarate",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Toba Matache",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "punga",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2038,25 +2430,29 @@
           "product_name": "Prosecco Doc Rose",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Greek Yogurt",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Polenta Flour",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Schwarzbier Beer",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2074,19 +2470,22 @@
           "product_name": "Latte fresco",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Santhè limone",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Pane ciabatte",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2114,7 +2513,8 @@
           "product_name": "Tigros Ivrea — latte fresco, pane ai cereali, mix orientale, cetrioli, banane, 2x shopper bio",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2132,7 +2532,8 @@
           "product_name": "OTTICA Vis A Vis Burolo — 2x lenti a contatto (sconto -13.10 cad.)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2150,25 +2551,29 @@
           "product_name": "Pane pita",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "pesto basilico",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "pesche nettarine",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "shopper bio",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2186,13 +2591,15 @@
           "product_name": "Pop corn Carrefour",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Cincișor metodo lento",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2210,13 +2617,15 @@
           "product_name": "Pizza/focaccia",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "pancetta affumicata",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2234,7 +2643,8 @@
           "product_name": "Gustul de Acasa Ivrea — negro icre sarate (caviar 10%)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2252,7 +2662,8 @@
           "product_name": "Tigros Ivrea — carta igienica, uova, succo limone, fettine coppa, salsiccia, latte, melanzane, peperoni, misticanza, mix orientale, pomodoro, shopper bio x3",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2270,7 +2681,8 @@
           "product_name": "PANE PITA x4 @0.69",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2288,7 +2700,8 @@
           "product_name": "ACQUA MIN.EFFERV. 1.62, PROSECCO SPUMANTE 3.99",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2306,7 +2719,8 @@
           "product_name": "Lidl Ivrea 27/08: birra lager, acqua effervesc., prosciutto cotto",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2324,7 +2738,8 @@
           "product_name": "CONAD 27/08: latte, pizza/focaccia, nettare, salam mil",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2342,13 +2757,15 @@
           "product_name": "DdT #9531 — Domus Edilizia, SR Scorrevole PVC 100mm x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "SR Ispezione Lineare PVC 100mm x2 (Baltea Group)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2366,7 +2783,8 @@
           "product_name": "Tigros Ivrea — pane a fette ai cereali, latte fres.in",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2384,7 +2802,8 @@
           "product_name": "Tigros Ivrea - bifteck, pomodoro, prosciutto cotto, salsiccia, peperoni, cetrioli, insalata, uova, mele gala, shopper bio",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2402,13 +2821,15 @@
           "product_name": "Sconto Lidl Plus (feta",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "uva)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2426,7 +2847,8 @@
           "product_name": "Banane 1.182kg",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2444,7 +2866,8 @@
           "product_name": "Carote XXL 1250g",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2462,7 +2885,8 @@
           "product_name": "Sacch. ortofr. biograd x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2480,7 +2904,8 @@
           "product_name": "Uva red globe 1.208kg",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2498,7 +2923,8 @@
           "product_name": "Sacchetti congel. 3L",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2516,7 +2942,8 @@
           "product_name": "Mirtilli rossi essic.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2534,7 +2961,8 @@
           "product_name": "Preparato per paella",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2552,7 +2980,8 @@
           "product_name": "Pane pita x4",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2570,7 +2999,8 @@
           "product_name": "Pate funghi melavza",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2588,7 +3018,8 @@
           "product_name": "Gorgonzola piccante",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2606,7 +3037,8 @@
           "product_name": "Mozzarella multipack",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2624,7 +3056,8 @@
           "product_name": "Feta greca DOP",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2642,7 +3075,8 @@
           "product_name": "Noci sgusciate XXL x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2660,7 +3094,8 @@
           "product_name": "Acqua min. effervesc. x12",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2678,7 +3113,8 @@
           "product_name": "Shopper biodegradabile x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2696,7 +3132,8 @@
           "product_name": "Patate spicchi, involtini pollo, kefir bianco 480g, rusticone olio EVO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2714,7 +3151,8 @@
           "product_name": "Ciambella 55g x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2732,7 +3170,8 @@
           "product_name": "Latte int. fresco val",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2750,7 +3189,8 @@
           "product_name": "Shopper biodegrad. 3pz",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2768,7 +3208,8 @@
           "product_name": "Melone retato 1.382kg x1.59 (sconto Lidl Plus -0.56)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2786,7 +3227,8 @@
           "product_name": "Pesche noci XXL",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2804,7 +3246,8 @@
           "product_name": "Melanzane 1.598kg x1.69",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2822,7 +3265,8 @@
           "product_name": "Ananas 2.836kg x1.19 (sconto Lidl Plus -0.56)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2840,7 +3284,8 @@
           "product_name": "Melanzane 2.462kg x1.69",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2858,7 +3303,8 @@
           "product_name": "Pagnottina",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2876,7 +3322,8 @@
           "product_name": "Kefir XXL 3pz",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2894,7 +3341,8 @@
           "product_name": "Merluzzetti atlantici 2pz",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2912,7 +3360,8 @@
           "product_name": "POS OSPEDALE IVREA DEA IVREA (spital)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2930,7 +3379,8 @@
           "product_name": "CIPOLLOTTI GR.200",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2948,7 +3398,8 @@
           "product_name": "COTOLETTE DI SUINO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2966,7 +3417,8 @@
           "product_name": "MELANZANE LUNGHE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -2984,7 +3436,8 @@
           "product_name": "SHOPPER BIO OF 60PER",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3002,7 +3455,8 @@
           "product_name": "FINOCCHI",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3020,7 +3474,8 @@
           "product_name": "TIGROS LATTE FRES.IN",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3038,7 +3493,8 @@
           "product_name": "DISPOSIZIONE RIF:226095832 BEN. Andrei Elena Intesa giroconto (transfer Elena)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3056,7 +3512,8 @@
           "product_name": "POS PAYPAL *GOOGLE GOOGLE Dublin",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3074,7 +3531,8 @@
           "product_name": "POS Amazon.it LUXEMBOURG",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3092,7 +3550,8 @@
           "product_name": "POS Amazon.it LUXEMBOURG",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3110,7 +3569,8 @@
           "product_name": "RICAMBI/ACCESSORI AUTO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3128,7 +3588,8 @@
           "product_name": "SCOPA REGOLAB. ACCIAIO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3146,7 +3607,8 @@
           "product_name": "POS UNICOOP TIRRENO S.C.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3164,7 +3626,8 @@
           "product_name": "POS ESSELUNGA CARRARA TU",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3182,7 +3645,8 @@
           "product_name": "POS 12CDT-CDT TRATTA A (tren)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3200,7 +3664,8 @@
           "product_name": "POS IN'S MERCATO SPA CDC",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3218,7 +3683,8 @@
           "product_name": "POS IVREA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3236,7 +3702,8 @@
           "product_name": "POS SILARIO NORD MYCHEF",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3254,7 +3721,8 @@
           "product_name": "POS SILARIO NORD MYCHEF",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3272,7 +3740,8 @@
           "product_name": "POS LAVAGNA COMMERC.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3290,7 +3759,8 @@
           "product_name": "POS ASPIT SARZANA (autostrada)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3308,7 +3778,8 @@
           "product_name": "POS ENI 34305 (carburant)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3326,7 +3797,8 @@
           "product_name": "PANE PITA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3344,7 +3816,8 @@
           "product_name": "ACQUA MIN.EFFERV.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3362,7 +3835,8 @@
           "product_name": "SALAMETTO CACCIATORE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3380,7 +3854,8 @@
           "product_name": "SALAMETTO PICCANTE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3398,7 +3873,8 @@
           "product_name": "KEFIR XXL",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3416,7 +3892,8 @@
           "product_name": "MSC FISH BURGER",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3434,7 +3911,8 @@
           "product_name": "PAELLA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3452,7 +3930,8 @@
           "product_name": "YOGURT GRECA CREMOSO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3470,7 +3949,8 @@
           "product_name": "SHOPPER BIODEGRAD.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3488,7 +3968,8 @@
           "product_name": "Caffe Espresso",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3506,7 +3987,8 @@
           "product_name": "PAN SOFFIOUF EDAMER FETTE 150GP PROSC. COTTO GRANGUSTILATTE FRESCO AQU DIGINGER DI",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3524,7 +4006,8 @@
           "product_name": "POS ASSOCIAZIONE DI PUBB",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3542,7 +4025,8 @@
           "product_name": "SHOPPER CASSE SELF",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3560,7 +4044,8 @@
           "product_name": "UVA BIANCA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3578,7 +4063,8 @@
           "product_name": "SHOPPER BIO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3596,7 +4082,8 @@
           "product_name": "POMODORO OBLUNGO ROS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3614,7 +4101,8 @@
           "product_name": "PRIMIA CARTA IGIENICA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3632,7 +4120,8 @@
           "product_name": "PRIMIA BOBINA ASCIUG",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3650,7 +4139,8 @@
           "product_name": "PRIMIA INSALATA MIXTA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3668,7 +4158,8 @@
           "product_name": "PRIMIA MIX ORIENTALE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3686,7 +4177,8 @@
           "product_name": "PAGNOTTA VARESINA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3704,7 +4196,8 @@
           "product_name": "CIPOLLOTTI GR.200",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3722,7 +4215,8 @@
           "product_name": "PROSCIUTTO COTTO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3740,7 +4234,8 @@
           "product_name": "PRIMIA CACIOTTA GR.1",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3758,7 +4253,8 @@
           "product_name": "PRIMIA ANANAS LT.1",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3776,7 +4272,8 @@
           "product_name": "PRIMIA ARANCIA LT.1",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3794,7 +4291,8 @@
           "product_name": "SCONTO VALORE OLIO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3812,7 +4310,8 @@
           "product_name": "DESANTIS OLIO EV CL",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3830,19 +4329,22 @@
           "product_name": "GIUNTO PES.ANG",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "LASTR.ANG.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "SUPPORTO filettati",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3860,7 +4362,8 @@
           "product_name": "POS BLUESKY",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3878,7 +4381,8 @@
           "product_name": "POS SUPERMERCATO MARGHER",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3896,7 +4400,8 @@
           "product_name": "POS ASSOCIAZIONE DI PUBB",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3914,7 +4419,8 @@
           "product_name": "POS ASSOCIAZIONE DI PUBB",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3932,7 +4438,8 @@
           "product_name": "AMACA IN COTONE 200X100CM 22,00%",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3950,7 +4457,8 @@
           "product_name": "ARANCANTA BARBECQUA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3968,7 +4476,8 @@
           "product_name": "ACQUA MINI EPERV: RISO, BASMATI VALORE SCONTI SUBTOTALE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -3986,7 +4495,8 @@
           "product_name": "Pagamento elettronico",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4004,7 +4514,8 @@
           "product_name": "POS PAYPAL VERY MOBILE (ricarica telefon)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4022,7 +4533,8 @@
           "product_name": "POS SAT GENOVA OVEST (autostrada)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4040,7 +4552,8 @@
           "product_name": "POS NUOVA SIDAP SRL 9177",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4058,7 +4571,8 @@
           "product_name": "POS GENOVA FOOD KIOSK",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4076,7 +4590,8 @@
           "product_name": "POS GENOVA FOOD CO WORKE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4094,7 +4609,8 @@
           "product_name": "POS GENOVA FOOD KIOSK",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4112,7 +4628,8 @@
           "product_name": "POS ASPIT SANTHIA (autostrada)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4130,7 +4647,8 @@
           "product_name": "POS CARREFOUR 0752",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4148,7 +4666,8 @@
           "product_name": "POS TECHSHOP",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4166,7 +4685,8 @@
           "product_name": "POS TECHSHOP",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4184,7 +4704,8 @@
           "product_name": "POS DISTRIBUTORE CONAD",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4202,7 +4723,8 @@
           "product_name": "PRODOTTO FUORI ARCHIVIO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4220,7 +4742,8 @@
           "product_name": "LIPSA HYDRATIZZ BOOST MICROPEFF x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4238,7 +4761,8 @@
           "product_name": "VENTILATORE RICARICABIL (ventilator reîncărcabil)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4256,7 +4780,8 @@
           "product_name": "AMACA IN COTONE 200X100CM (hamacă bumbac) - sconto 30%",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4274,7 +4799,8 @@
           "product_name": "POS BAR FANTE DI CUORI D",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4292,7 +4818,8 @@
           "product_name": "Tigros Ivrea - peperoni ros, shopper bio x3, passata Cirio, passata Rodolfi, latte fresco, passata Mutt, pere Carmen, noci sgusciate, pomodoro ram, zucchine, cetrioli, oral-b filo, mix orientale, rucola, sconti vari",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4310,7 +4837,8 @@
           "product_name": "Lidl Ivrea - latte fresco intero, sconto 20%, merendina al latte, acqua efferv. x6",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4328,7 +4856,8 @@
           "product_name": "POS D",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4346,7 +4875,8 @@
           "product_name": "ACCENDINI PENNY 3PZ",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4364,7 +4894,8 @@
           "product_name": "COCA COLA PET 0.45L",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4382,7 +4913,8 @@
           "product_name": "SCONTO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4400,7 +4932,8 @@
           "product_name": "KEFIR FRUTTA ASS480G",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4418,7 +4951,8 @@
           "product_name": "LATTE PS FRESCO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4436,7 +4970,8 @@
           "product_name": "POS D",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4454,7 +4989,8 @@
           "product_name": "Sacchetto Ortofrutta Biodegradabile",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4472,7 +5008,8 @@
           "product_name": "Birra Analcolica",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4490,7 +5027,8 @@
           "product_name": "Banane 0.832kg",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4508,7 +5046,8 @@
           "product_name": "Pomodori Ciliegino",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4526,7 +5065,8 @@
           "product_name": "Aglio Bianco",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4544,7 +5084,8 @@
           "product_name": "Pane Pita x4",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4562,7 +5103,8 @@
           "product_name": "Muesli Frutta e Semi",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4580,7 +5122,8 @@
           "product_name": "Feta DOP in Salamoia",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4598,7 +5141,8 @@
           "product_name": "Frollini Grano Saraceno Zucchero Canna",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4616,7 +5160,8 @@
           "product_name": "Yogurt Intero Bianco x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4634,7 +5179,8 @@
           "product_name": "Cipolle Dorate 1kg",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4652,7 +5198,8 @@
           "product_name": "2x Tortel Superfi Carne, Cavolo, Sacchetto ortofrutta, 6x Latte Kefir, 2x Ricotta Bio, Lievito Fresco",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4670,7 +5217,8 @@
           "product_name": "Pignoletto DOC Spumante, Acqua Sant'Anna, MixMatch -1.54",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4688,7 +5236,8 @@
           "product_name": "Lidl Ivrea — acqua x18, pane pita x8, shopper bio, spumante brut, fish burger x2, nettare pesca, panna fresca, nettare pera, anguria box, riso basmati",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4706,7 +5255,8 @@
           "product_name": "Lidl Ivrea - uva sultanina, panna fresca, nettare pera, latte kefir x3, acqua efferv x6, shopper biodegrad",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4724,7 +5274,8 @@
           "product_name": "Tigros Ivrea - latte x2, ammoniaca, succo, pomodoro, peperoni, mix orientale, pop corn, mirtilli, concentrato, prugne, euroverde, mele gala, shopper bio x2, shopper casse self",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4742,7 +5293,8 @@
           "product_name": "PRELIEVO E/C 500 EUR (retragere ATM)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4760,7 +5312,8 @@
           "product_name": "Importo personali",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4778,7 +5331,8 @@
           "product_name": "Piadina con Lardo di Arnad",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4796,13 +5350,15 @@
           "product_name": "D",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "Samone - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4820,7 +5376,8 @@
           "product_name": "Due Fratelli Storino - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4838,7 +5395,8 @@
           "product_name": "Aquila Nera Ivrea - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4856,7 +5414,8 @@
           "product_name": "Lidl 565 Ivrea - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4874,7 +5433,8 @@
           "product_name": "Bennet Vigliano Biellese - BIR.PORETTI 3 VAP.66ML x2, PANE INTEGRA AFF5, PESCHE NOCI POLPA GIALLA, SHOPPER BIO P2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4892,7 +5452,8 @@
           "product_name": "Lidl Biella - LATTE FRESCO PS, BANANE, ACQUA MINERALE NATUR x6",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4910,7 +5471,8 @@
           "product_name": "POS LIDL 565",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4928,7 +5490,8 @@
           "product_name": "POS GASOLINE CAFE DI GI",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4946,7 +5509,8 @@
           "product_name": "POS CONAD CITY",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4964,7 +5528,8 @@
           "product_name": "POS CONAD CITY",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -4982,7 +5547,8 @@
           "product_name": "POS CONAD CITY",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5000,7 +5566,8 @@
           "product_name": "POS TIGROS SPA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5018,7 +5585,8 @@
           "product_name": "Bee Karin - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5036,7 +5604,8 @@
           "product_name": "Pizzeria Cleopatra - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5054,7 +5623,8 @@
           "product_name": "Leoni Italo - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5072,7 +5642,8 @@
           "product_name": "D260 Aosta - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5090,7 +5661,8 @@
           "product_name": "Lidl 2551 - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5108,7 +5680,8 @@
           "product_name": "Amazon - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5126,7 +5699,8 @@
           "product_name": "Action Burolo - LEGO TARTARUGA, CARTA DA FORNO, SOLE MEMORY FOAM, SEMI GIRASOLE, SEMI CHIA, STAMPO GHIACCIO, ORGANIZER, CINTURA DONNA, HUGGIES 56pz, FAZZOLETTI x2, SPAZZOLA, CAVO USB-C, CIF CREMA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5144,7 +5718,8 @@
           "product_name": "Maxi Di Samone (D Più) - GELATO ALLA NOCCIOLA, SPUMANTE RIBOLLA GIALLA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5162,7 +5737,8 @@
           "product_name": "ADDEBITO CANONE CONTO CORRENTE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5180,7 +5756,8 @@
           "product_name": "IN's Mercato SPA - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5198,7 +5775,8 @@
           "product_name": "Mediobanca - Canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5216,7 +5794,8 @@
           "product_name": "Conad City - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5234,7 +5813,8 @@
           "product_name": "Tigros Ivrea - EUROVERDE MISTA, SALSICCIA x2, LATTE FRESCO x2, PANE A FETTE x2, CIPOLLOTTI, OLIO EV CL, PEPERONI, PATATE, MIX ORIENTALE, POMODORO, CETRIOLI, ANGURIE MINI, SHOPPER BIO x4, SHOPPER CASSE SELF (sconto -3.26)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5252,7 +5832,8 @@
           "product_name": "Conad Settimo Vittone - MOJITO SODA, ACQUA EFF.NAT x2, ORANSODA (sconto Carta Insieme -0.14)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5270,7 +5851,8 @@
           "product_name": "Lidl 565 - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5288,7 +5870,8 @@
           "product_name": "Gasoline Cafe - POS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5306,7 +5889,8 @@
           "product_name": "Conad Settimo Vittone - PIZZA/FOCACCIA, SUSINE METIS (sconto -0.81), LATTE MICROF.PS",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5324,7 +5908,8 @@
           "product_name": "Lidl Ivrea - SHOPPER BIODEGRAD, PROSCIUTTO COTTO, GOUDA A FETTE, PANE PITA x4, ACQUA MIN.EFFERV x2, MELONE RETATO, LATTE DI KEFIR, POMODORI GRAPPOLO, SACCH.ORTOFR.BIO, LATTE FRESCO INTERO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5342,7 +5927,8 @@
           "product_name": "Conad Pont Saint Martin - ACQUA EFF.NAT, SHOPPER BIO, PIZZA/FOCACCIA, PROSCIUT.COTTO, LATTE MICROF.INT",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5360,7 +5946,8 @@
           "product_name": "Lidl Ivrea - SEDIA DA CAMPEGGIO x2 (€19.98), OCCHIALI DA LETTURA (€1.99)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5378,7 +5965,8 @@
           "product_name": "Lidl Ivrea - ACQUA MIN.EFFERV x12, NESQUIK CACAO, LASAGNE BOLOGNESE, MELONE RETATO, MELONE GIALLO, LATTE FRESCO INTERO, BUCATO DA CAMPEGGIO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5396,7 +5984,8 @@
           "product_name": "Lidl Ivrea - occhiali lettura",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5414,7 +6003,8 @@
           "product_name": "Lidl Ivrea - sedia campeggio,bucato campeggio",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5432,7 +6022,8 @@
           "product_name": "Lidl Ivrea - acqua frizzante,Nesquik,lasagna,meloni x2,latte fresco",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5450,7 +6041,8 @@
           "product_name": "Maxi Di Samone (D Più) - AURORE LAZZARONI MAXI, YOGURT GRECO 10% BIANCO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5468,7 +6060,8 @@
           "product_name": "Conad Pont Saint Martin - ACQUA CONAD, PANE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5486,7 +6079,8 @@
           "product_name": "Conad Pont Saint Martin - SHOPPER BIO, LATTE MICROF.INT, ACQUA EFF.NAT x2, PIZZA/FOCACCIA x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5504,7 +6098,8 @@
           "product_name": "iN's mercato Cavaglià - ARANCIATA 20% SUCCO, BEVAND.MIRTILLO NERO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5522,7 +6117,8 @@
           "product_name": "iN's mercato Banchette - JEANS UOMO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5540,7 +6136,8 @@
           "product_name": "iN's mercato Banchette - FAGIOLI BORLOTTI x6, SUCCO ANANAS, OLIO SEMI GIRASOLE, LATTE KEFIR x6, RICOTTA BIO x2, ZUCCHINE, SACCHETTO ORTOFRUTTA, CAROTE, 3 CONTENITORI",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5558,7 +6155,8 @@
           "product_name": "Tigros Ivrea - carta igen 1.99, vileda spugna x2 2.58, shopper bio x2 0.02, shopper casse self 0.10",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5576,7 +6174,8 @@
           "product_name": "Tigros Ivrea - stelline 0.59, latte 0.99, olio semi 1.59, cipollotti 1.33, mix orientale 1.00, olio semi 1.59, meloni 1.88",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5594,7 +6193,8 @@
           "product_name": "Lidl Ivrea - cono panna latte x2 (0.89 cad)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5612,7 +6212,8 @@
           "product_name": "Panetteria Borgesio - prodotti da forno",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5630,7 +6231,8 @@
           "product_name": "Carrefour Burolo - shopper bio 0.24, bobina ultra 2.29, sgr.spr marsigl 9.09, sgr.spr disinf x2 18.18 (sconto -12.30)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5648,7 +6250,8 @@
           "product_name": "Carrefour Burolo - jeans lav wolfridge",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5666,7 +6269,8 @@
           "product_name": "Carrefour Burolo - tarallini finocchio",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5684,7 +6288,8 @@
           "product_name": "Lidl Ivrea - libro attivita bimbi (Matei)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5702,7 +6307,8 @@
           "product_name": "Lidl Ivrea - shopper biodegrad 0.40, sacch ortofrutticoli 0.02, scott carta igen fam 4.99",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5720,7 +6326,8 @@
           "product_name": "Lidl Ivrea - macinato tacchino 5.98, macinato misto 4.99, cono panna 0.89, panna fresca 1.39, pinot chardonnay 1.69, latte PS 1.19, latte intero 2.50, pomodori 2.35, pesche 1.99, avocado 0.99, frollini 4.38, cipolle dorate 1.19, susine 1.99, melone 2.29, cipolle rosse 2.49 (sconto -0.52)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5738,7 +6345,8 @@
           "product_name": "Conad — costine suino, pizza/focaccia, latte int",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5756,7 +6364,8 @@
           "product_name": "OVS Ivrea — îmbrăcăminte",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5774,7 +6383,8 @@
           "product_name": "CONAD Casaliggi Settimo Vittone - latte, prosciutto cotto, pizza/bocaccia",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5792,7 +6402,8 @@
           "product_name": "Bar Castoro St Christo — cafea/bar",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5810,7 +6421,8 @@
           "product_name": "Lidl Ivrea 21 Iul: anguria, acqua, piselli, latte, lasagne, fettuccine, mortadella, salametto, pomodoro, shopper bio, quartirolo, saltimbocca, succo tropicale",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5828,7 +6440,8 @@
           "product_name": "PayPal Google — abonament Google",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5846,7 +6459,8 @@
           "product_name": "Gasoline Cafe — cafea/bar",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5864,7 +6478,8 @@
           "product_name": "IN's mercato Ivrea — kefir, pomodori oblunghi, peperoncini rossi, angurie",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5882,7 +6497,8 @@
           "product_name": "TorinoNord — auto/taxe",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5900,7 +6516,8 @@
           "product_name": "IKEA Collegno — Pizza Margherita x2",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5918,7 +6535,8 @@
           "product_name": "Florivcom Alimentari Rivarolo C.se — alimentari",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5936,7 +6554,8 @@
           "product_name": "IKEA Collegno — Angolo Occasione, SKADIS, UPPERATTA (mobili/accessori casa)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5954,7 +6573,8 @@
           "product_name": "IKEA Collegno — Pizza Margherita, bevanda, patatine fritte",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5972,7 +6592,8 @@
           "product_name": "Ollama — AI/cloud services",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -5990,7 +6611,8 @@
           "product_name": "POS-IN'S MERCATO - CDC 175CAVAGLIA'",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6008,7 +6630,8 @@
           "product_name": "POS-PAGOPA-NEXICORSO SEMPIONE 55 YMILANO                                            20145 MI",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6026,7 +6649,8 @@
           "product_name": "Penny Market Biella — alimente (categoria corectata din imbracaminte)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6044,7 +6668,8 @@
           "product_name": "Lidl Ivrea — latte, mostarda, biscotti caramel, mozzarella",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6062,7 +6687,8 @@
           "product_name": "Penny Biella - LATTE INT. FRESCO VAL",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6080,7 +6706,8 @@
           "product_name": "Penny - latte int fresco val",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6098,7 +6725,8 @@
           "product_name": "POS-STADIUM PIZZERIA KEBA.BIELLA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6116,7 +6744,8 @@
           "product_name": "POS-PENNY MARKET S.R.L.BIELLA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6134,7 +6763,8 @@
           "product_name": "POS-LIDL 2551IVREA",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6152,7 +6782,8 @@
           "product_name": "Linear Assicurazioni Bologna — asigurare duba Opel (categoria corectata din sanatate)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6170,7 +6801,8 @@
           "product_name": "POS-D116 Vigliano BielleseVigliano Biel",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6188,7 +6820,8 @@
           "product_name": "Penny Biella — guizza naturale 2L, latte PS fresco, coca cola 0.45L",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6206,7 +6839,8 @@
           "product_name": "Bennet Vigliano Biellese — alette pollo sapor, pan pizza, latte intero micr, shopper bio",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6224,7 +6858,8 @@
           "product_name": "Lidl - acqua, carote, pesto, banane, alimenti",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6242,7 +6877,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 10,99 RON DEL 11.07.2026 A (ROM) LUKOIL CARTA ****2575 CAU 98105 NDS 882363169",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6260,7 +6896,8 @@
           "product_name": "POS-LIDL 511SAINT CHRISTO",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6278,7 +6915,8 @@
           "product_name": "POS-TRAVAGLINI VITTORIO DPAVONE CANAVE",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6296,7 +6934,8 @@
           "product_name": "Bennet Pavone Canavese — pesche, siciliano, mortadella, crudo, cipollotti, prezzemolo, peperoncini, cetrioli, sacchetti",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6314,7 +6953,8 @@
           "product_name": "Panetteria Borgesio (prodotti da forno)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6332,7 +6972,8 @@
           "product_name": "IN's mercato alimente (legume, lactate, băuturi)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6350,7 +6991,8 @@
           "product_name": "Lidl Ivrea alimente (acqua efferv. x18, biscotti, zucchine, aceto mele, patate 2.06kg, latte x3, pomodori, anguria, shopper bio)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6368,7 +7010,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 120,00 RON DEL 10.07.2026 A (ROM) KEBAP SHOP CARTA ****2575 CAU 98105 NDS 881416503",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6386,7 +7029,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 300,24 RON DEL 11.07.2026 A (ROM) ROMPETROL RC077 CHIA              CARTA ****2575 CAU 98105 NDS 881658065",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6404,7 +7048,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 20,44 RON DEL 07.07.2026 A (ROM) KAUFLAND 8970 BRAGAD               CARTA ****2575 CAU 98105 NDS 880463872",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6422,7 +7067,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 37,98 RON DEL 04.07.2026 A (ROM) KAUFLAND 8970 BRAGAD               CARTA ****2575 CAU 98105 NDS 879840716",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6440,7 +7086,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 95,73 RON DEL 04.07.2026 A (ROM) LIDL RO 0195 CARTA ****2575 CAU 98105 NDS 879425668",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6458,7 +7105,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 260,94 RON DEL 04.07.2026 A (ROM) KAUFLAND 8970 BRAGAD              CARTA ****2575 CAU 98105 NDS 879425669",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6476,7 +7124,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 13,49 RON DEL 30.06.2026 A (ROM) CARREFOUR ALEXANDRIE               CARTA ****2575 CAU 98105 NDS 878230866",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6494,7 +7143,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 83,32 RON DEL 30.06.2026 A (ROM) LEROY MERLIN ALEXAND               CARTA ****2575 CAU 98105 NDS 878230867",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6512,7 +7162,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 24,94 RON DEL 30.06.2026 A (ROM) G010 BRAGADIRU                     CARTA ****2575 CAU 98105 NDS 878230868",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6530,7 +7181,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 14,24 RON DEL 30.06.2026 A (ROM) KAUFLAND 5470 ODAI                 CARTA ****2575 CAU 98105 NDS 878230869",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6548,7 +7200,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6566,7 +7219,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 3,00 RON DEL 29.06.2026 A (ROM) STB VALIDATOARE                     CARTA ****2575 CAU 98105 NDS 877918096",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6584,7 +7238,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 46,93 RON DEL 30.06.2026 A (ROM) G010 BRAGADIRU                     CARTA ****2575 CAU 98105 NDS 877967143",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6632,7 +7287,8 @@
           "product_name": "Penny Biella — Coca Cola PET 0.45L",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6670,7 +7326,8 @@
           "product_name": "Bancomat - PRELIEVO E/C 120,00 EUR DEL 18.06.2026 A (ITA) POSTE ITALIANE CARTA ****2575 CAU 98005 NDS 874442933",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6688,7 +7345,8 @@
           "product_name": "LE.RO S.n.c bar (cappuccino, crema caffè)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6716,7 +7374,8 @@
           "product_name": "Disposizione - RIF:221749821BEN. Alessandro Tioli materiali scuola",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6734,7 +7393,8 @@
           "product_name": "Bancomat - PRELIEVO E/C 20,00 EUR DEL 17.06.2026 A (ITA) MONTE DEI PASCHI DI CARTA ****2575 CAU 98005 NDS 874127625",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6762,7 +7422,8 @@
           "product_name": "Lidl Ivrea — sacchetti ortofrutta bio, pomodoro oblungo, pane pita",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6810,7 +7471,8 @@
           "product_name": "Disposizione - RIF:221544584BEN. Condominio Panorama panorama acconto 10\" condominio 2025-2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6828,7 +7490,8 @@
           "product_name": "Action Assago — martello gomma €3.99, set punte €3.49",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6846,7 +7509,8 @@
           "product_name": "Regione Piemonte - tributi/IMU (pagoPA, scad. MAR-2027, CF VNVLNE79E66Z129Q)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6894,7 +7558,8 @@
           "product_name": "Alimente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6932,7 +7597,8 @@
           "product_name": "Lidl Ivrea alimente (shopper, banane, kefir, cornetto albicocca, quartirolo, chardonnay, latte, acqua efferv.)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6950,7 +7616,8 @@
           "product_name": "Bilet di chiesa saggio dans (Matei)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6968,7 +7635,8 @@
           "product_name": "Alimente card (Elena)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -6986,7 +7654,8 @@
           "product_name": "Alimente card (Elena)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7004,7 +7673,8 @@
           "product_name": "Wizz Air TRN-OTP / OTP-TRN (bilet avion)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7022,7 +7692,8 @@
           "product_name": "Lapte",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7040,7 +7711,8 @@
           "product_name": "D Più Samone: yogurt greco bianco",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7058,7 +7730,8 @@
           "product_name": "Panetteria Borgesio - Banchette: prodotti da forno",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7076,7 +7749,8 @@
           "product_name": "iN's mercato - Banchette di Ivrea: kefir x6, mele Fuji",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7114,7 +7788,8 @@
           "product_name": "Pizza (Elena)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7132,7 +7807,8 @@
           "product_name": "Tezenis Ivrea: leggings cotone",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7150,7 +7826,8 @@
           "product_name": "Autoricambi Capellaro — Ricambi/Accessori auto",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7218,7 +7895,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7256,7 +7934,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 6260027984 -N.    1614131959",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7334,7 +8013,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 181,68 EUR DEL 21.05.2026 A (ITA) PAGOPA-NEXI CARTA ****2575 CAU 98105 NDS 865863829",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7382,7 +8062,8 @@
           "product_name": "Disposizione - RIF:219596185BEN. Condominio Panorama acconto 7' - 8' - 9' condominio 2025-2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7400,7 +8081,8 @@
           "product_name": "Taxa regionala Regione Piemonte (PagoPA, 12 luni, scad Apr-2027)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7438,7 +8120,8 @@
           "product_name": "Mediobanca Premier — Bonific trattamento neuropsicomotorio (fattura 30-2026)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7456,7 +8139,8 @@
           "product_name": "Lidl Ivrea",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7524,7 +8208,8 @@
           "product_name": "D Più Samone",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7542,7 +8227,8 @@
           "product_name": "iN's mercato",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7630,7 +8316,8 @@
           "product_name": "iN's mercato — Banchette di Ivrea: patate €2.49, piselli €1.79, latte PET €1.25, kefir x4 €3.56",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7738,7 +8425,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7836,7 +8524,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 7260032371 -N.    1611000984",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7874,7 +8563,8 @@
           "product_name": "Bancomat - PRELIEVO E/C 20,00 EUR DEL 25.04.2026 A (ITA) BCC D'ALBA CARTA ****2575 CAU 98005 NDS 858546752",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -7972,7 +8662,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 115,90 EUR DEL 25.04.2026 A (ITA) PAGOPA-NEXI CARTA ****2575 CAU 98105 NDS 858210662",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8170,7 +8861,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 189,98 EUR DEL 16.04.2026 A E (ITA) GRANDVISION                     CARTA ****2575 CAU 98105 NDS 855666775",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8378,7 +9070,8 @@
           "product_name": "copie cheie",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8396,7 +9089,8 @@
           "product_name": "cafea",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8414,7 +9108,8 @@
           "product_name": "EuroSpin alimente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8452,7 +9147,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8470,7 +9166,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 6260014623 -N.    1607632399",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8488,7 +9185,8 @@
           "product_name": "Conad Casaliggi Settimo Vittone: mele, grana, coppa, pizza, cornetti, costine, pesto, mortadella, prosciutto",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8506,7 +9204,8 @@
           "product_name": "ENI motorina (2x50€)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8524,7 +9223,8 @@
           "product_name": "MD alimente pranz",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8542,7 +9242,8 @@
           "product_name": "Lidl alimente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8560,7 +9261,8 @@
           "product_name": "cafea bar",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8578,7 +9280,8 @@
           "product_name": "cafea bar",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8596,7 +9299,8 @@
           "product_name": "IN'S mercato alimente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8614,7 +9318,8 @@
           "product_name": "MD alimente pranz",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8632,13 +9337,15 @@
           "product_name": "Ribes lamiere",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         },
         {
           "product_name": "siliconare",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8656,7 +9363,8 @@
           "product_name": "grebla unelte",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8674,7 +9382,8 @@
           "product_name": "cafea bar",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8692,7 +9401,8 @@
           "product_name": "pizza pranz",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8710,7 +9420,8 @@
           "product_name": "Delega Unica - F24 WEB DEL 2026-03-23/00.12.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8728,7 +9439,8 @@
           "product_name": "Samone condominiu",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8746,7 +9458,8 @@
           "product_name": "cafea la bar",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8764,7 +9477,8 @@
           "product_name": "DPiu",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8782,7 +9496,8 @@
           "product_name": "pantaloni",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8800,7 +9515,8 @@
           "product_name": "Lidl alimente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8818,7 +9534,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 2.300,00 EUR DEL 03.03.2026 A (ITA) NOTAIO ALDO PRESBITE            CARTA ****2575 CAU 98105 NDS 843421485",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8836,7 +9553,8 @@
           "product_name": "Interessi - ADDEBITO INTERESSI",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8854,7 +9572,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8872,7 +9591,8 @@
           "product_name": "Delega Unica - F24 WEB DEL 2026-02-23/00.40.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8890,7 +9610,8 @@
           "product_name": "Disposizione - RIF:212470388BEN. sara rosella germano fattura n. 265-2025 data 19.12.2025",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8918,7 +9639,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 401,58 EUR DEL 03.02.2026 A (ITA) PRIMA ASSICURAZIONI               CARTA ****2575 CAU 98105 NDS 835679112",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8936,7 +9658,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 6260001384 -N.    1603300631",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8954,7 +9677,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8972,7 +9696,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 146,55 EUR DEL 17.01.2026 A E (ITA) BENNET 22 CARTA ****2575 CAU 98105 NDS 831363723",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -8990,7 +9715,8 @@
           "product_name": "Delega Unica - F24 WEB DEL 2026-01-05/10.52.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9008,7 +9734,8 @@
           "product_name": "Disposizione - RIF:209914192BEN. Condominio Panorama 6\" Acconto condominio 2025-2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9026,7 +9753,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9054,7 +9782,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 3,00 RON DEL 29.12.2025 A (ROM) STB VALIDATOARE                     CARTA ****2575 CAU 98105 NDS 826089197",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9082,7 +9811,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 1.076,14 RON DEL 28.12.2025 A (ROM) F TEI RAHOVA S5 C16             CARTA ****2575 CAU 98105 NDS 825765391",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9100,7 +9830,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 7250112843 -N.    1535003201",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9118,7 +9849,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 165,38 EUR DEL 21.12.2025 A (DEU) PAYPAL ATPAUTOTEIL               CARTA ****2575 CAU 98105 NDS 824617291",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9136,7 +9868,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 200,35 EUR DEL 25.12.2025 A (MLT) WIZZ AIRSPY4HQ                    CARTA ****2575 CAU 98105 NDS 825073486",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9314,7 +10047,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9342,7 +10076,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 6250063988 -N.    1532303493",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9470,7 +10205,8 @@
           "product_name": "Disposizione - RIF:206602978BEN. Condominio Panorama 5\" acconto condominio 2025 - 2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9598,7 +10334,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 107,10 EUR DEL 12.11.2025 A (ITA) PAGOPA-NEXI CARTA ****2575 CAU 98105 NDS 812043162",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9816,7 +10553,8 @@
           "product_name": "Disposizione - RIF:205424090BEN. Condominio Panorama 4\"acconto condominio 2025-2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9834,7 +10572,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -9892,7 +10631,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 166,61 EUR DEL 25.10.2025 A E (ITA) BENNET 5 CARTA ****2575 CAU 98105 NDS 807335187",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10160,7 +10900,8 @@
           "product_name": "Bancomat - PRELIEVO E/C 20,00 EUR DEL 01.10.2025 A E (ITA) ISP 2297-CASTE CARTA ****2575 CAU 98005 NDS 800353102",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10198,7 +10939,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10216,7 +10958,8 @@
           "product_name": "Disposizione - RIF:203050777BEN. Condominio Panorama 2' acconto condominio anno 2025-2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10234,7 +10977,8 @@
           "product_name": "Disposizione - RIF:203050805BEN. Condominio Panorama 3' acconto condominio anno 2025-2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10252,7 +10996,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10270,7 +11015,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 7250073608 -N.    1522629828",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10288,7 +11034,8 @@
           "product_name": "Delega Unica - F24 WEB DEL 2025-08-27/08.52.",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10306,7 +11053,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 267,50 EUR DEL 16.08.2025 A (ITA) IKEA COLLEGNO                     CARTA ****2575 CAU 98105 NDS 787376810",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10324,7 +11072,8 @@
           "product_name": "Addebito SDD - AGOS DUCATO S.P.A.  - PR. 75996953/001/01 15/08/25 -N.    1521821117",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10342,7 +11091,8 @@
           "product_name": "Addebito SDD - Azienda Energia e Ga-Bolletta Nr. 6250038845 -N.    1520445107",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10360,7 +11110,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10378,7 +11129,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 100,00 EUR DEL 25.07.2025 A I (ITA) CASA DELLA GOMMA DI             CARTA ****2575 CAU 98105 NDS 780565979",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10396,7 +11148,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 219,11 EUR DEL 19.07.2025 A (ITA) PAYPAL ITLCOMPANYS               CARTA ****2575 CAU 98105 NDS 779037063",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10414,7 +11167,8 @@
           "product_name": "Disposizione - RIF:198802363BEN. Sara Rosella Germano P.Iva09666360012 pagamento finale, fattura n 47-2025",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10432,7 +11186,8 @@
           "product_name": "Disposizione - RIF:198805103BEN. Condominio Panorama 1' acconto condominio anno 2025-2026",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10450,7 +11205,8 @@
           "product_name": "Bancomat - PRELIEVO E/C 70,00 EUR DEL 17.07.2025 A E (ITA) ISP 3303-CASTE CARTA ****2575 CAU 98005 NDS 778124377",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10468,7 +11224,8 @@
           "product_name": "Pagam. POS - PAGAMENTO POS 399,64 EUR DEL 17.07.2025 A (ITA) SCALAPAY UNIEURO                 CARTA ****2575 CAU 98105 NDS 778124378",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10486,7 +11243,8 @@
           "product_name": "Addebito canone - Addebito canone conto corrente",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     },
@@ -10504,7 +11262,8 @@
           "product_name": "Trattamento Neuropsicomotorio Marzo 2025 - Sara Rosella Germano (Fattura 47-2025)",
           "price": null,
           "quantity": 1.0,
-          "unit": null
+          "unit": null,
+          "unit_price": null
         }
       ]
     }
@@ -12036,16 +12795,16 @@
     }
   ],
   "db_stats": {
-    "expenses": 628,
-    "expenses_total": 11526.78,
+    "expenses": 633,
+    "expenses_total": 11654.61,
     "ore_lucrate": 127,
     "ore_total": 1279.7,
     "pending": 0,
     "speza_offers": 1480
   },
   "db": {
-    "expenses": 628,
-    "expenses_total": 11526.78,
+    "expenses": 633,
+    "expenses_total": 11654.61,
     "ore_lucrate": 127,
     "ore_total": 1279.7,
     "pending": 0,
@@ -12068,7 +12827,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-26T08:39:38.666680"
+    "last_activity": "2026-12-26T15:46:35.852946"
   },
   "backup": {
     "last_backup": "2026-12-26 01:00",
@@ -12118,5 +12877,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-26T08:39:38.666762"
+  "lastUpdate": "2026-12-26T15:46:35.852999"
 }

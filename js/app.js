@@ -358,7 +358,7 @@ function renderGuda() {
       <div class="expense-item" data-expense-idx="${idx}" onclick="openReceiptDetail(${idx})">
         <div class="expense-left">
           <div class="expense-desc">${escapeHtml(e.description || '')}</div>
-          ${e.receipt_items && e.receipt_items.length ? `<div class="expense-items-preview">${e.receipt_items.map(it => `<span class="expense-item-chip">${escapeHtml(it.product_name || '')}${it.quantity && it.quantity !== 1 ? ' ×'+it.quantity : ''}${it.price != null ? ' €'+Number(it.price).toFixed(2) : ''}</span>`).join('')}</div>` : ''}
+          ${e.receipt_items && e.receipt_items.length ? `<div class="expense-items-preview">${e.receipt_items.map(itemChipHtml).join('')}</div>` : ''}
           <div class="expense-meta">
             <span class="expense-date">${dayMonth}</span>
             ${store ? `<span class="expense-store">${escapeHtml(store)}</span>` : ''}
@@ -370,6 +370,33 @@ function renderGuda() {
       </div>
     `;}).join('');
   }
+}
+
+// === RECEIPT DETAIL HELPERS ===
+function fmtQty(q) {
+  const n = Number(q);
+  if (!isFinite(n)) return '';
+  return String(parseFloat(n.toFixed(3)));
+}
+
+function itemQtyDetail(item) {
+  const qRaw = item.quantity != null ? Number(item.quantity) : 1;
+  const q = (isFinite(qRaw) && qRaw > 0) ? qRaw : 1;
+  const unit = item.unit ? String(item.unit) : '';
+  if (q === 1 && !unit) return '';
+  let up = item.unit_price;
+  if (up == null && item.price != null && q > 0) up = Number(item.price) / q;
+  let s = fmtQty(q);
+  if (unit) s += ' ' + unit;
+  if (up != null && isFinite(Number(up))) {
+    s += ' × €' + Number(up).toFixed(2) + (unit ? '/' + unit : '');
+  }
+  return s;
+}
+
+function itemChipHtml(it) {
+  const detail = itemQtyDetail(it);
+  return `<span class="expense-item-chip">${escapeHtml(it.product_name || '')}${detail ? ' · ' + escapeHtml(detail) : ''}${it.price != null ? ' €' + Number(it.price).toFixed(2) : ''}</span>`;
 }
 
 // === RECEIPT DETAIL MODAL ===
@@ -407,14 +434,16 @@ function openReceiptDetail(idx) {
 
   // Products HTML
   const productsHtml = items.map(item => {
-    const price = item.price != null ? '€' + item.price.toFixed(2) : '—';
+    const price = item.price != null ? '€' + Number(item.price).toFixed(2) : '—';
     const priceClass = item.price != null ? 'receipt-product-price has-price' : 'receipt-product-price';
-    const qty = item.quantity != null && item.quantity !== 1 ? ' ×' + item.quantity : '';
-    const unit = item.unit ? ' ' + escapeHtml(item.unit) : '';
-    const qtyLabel = (item.quantity != null && item.quantity !== 1) || unit ? `<span class="receipt-product-qty">(${item.quantity || 1}${unit})</span>` : '';
+    const detail = itemQtyDetail(item);
+    const qtyLabel = detail ? `<span class="receipt-product-qty">${escapeHtml(detail)}</span>` : '';
     return `
       <div class="receipt-product">
-        <span class="receipt-product-name">${escapeHtml(item.product_name || '')} ${qtyLabel}</span>
+        <div class="receipt-product-info">
+          <span class="receipt-product-name">${escapeHtml(item.product_name || '')}</span>
+          ${qtyLabel}
+        </div>
         <span class="${priceClass}">${price}</span>
       </div>
     `;
