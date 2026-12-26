@@ -2256,9 +2256,9 @@
         {
           "product_name": "POMODORO INSALATARO",
           "price": 3.31,
-          "quantity": 1.0,
-          "unit": null,
-          "unit_price": 3.31
+          "quantity": 1.106,
+          "unit": "kg",
+          "unit_price": 2.99
         },
         {
           "product_name": "CROIS.ALBIC.LIEV.MAD",
@@ -13283,7 +13283,7 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-26T15:52:21.808394"
+    "last_activity": "2026-12-26T15:55:32.795106"
   },
   "backup": {
     "last_backup": "2026-12-26 01:00",
@@ -13333,5 +13333,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-26T15:52:21.808502"
+  "lastUpdate": "2026-12-26T15:55:32.795183"
 }
