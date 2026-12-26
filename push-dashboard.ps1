@@ -3,7 +3,7 @@
 # Foloseste token-ul salvat local in .github-token (git-ignored)
 # Usage: powershell -File push-dashboard.ps1 "commit message"
 
-$repoPath = "C:\Users\and\.openclaw\workspace\smartlola-pwa"
+$repoPath = "C:\Users\ivano\.openclaw\workspace\smartlola-pwa"
 $tokenFile = Join-Path $repoPath ".github-token"
 
 if (-not (Test-Path $tokenFile)) {
