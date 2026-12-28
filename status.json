@@ -13256,7 +13256,7 @@
     "ore_lucrate": 127,
     "ore_total": 1279.7,
     "pending": 0,
-    "speza_offers": 1480
+    "speza_offers": 1492
   },
   "db": {
     "expenses": 633,
@@ -13264,7 +13264,7 @@
     "ore_lucrate": 127,
     "ore_total": 1279.7,
     "pending": 0,
-    "speza_offers": 1480
+    "speza_offers": 1492
   },
   "system_health": {
     "gateway": "up",
@@ -13283,10 +13283,10 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-26T15:55:32.795106"
+    "last_activity": "2026-12-28T08:20:22.619215"
   },
   "backup": {
-    "last_backup": "2026-12-26 01:00",
+    "last_backup": "2026-12-28 01:00",
     "next_backup": "02:00 RO"
   },
   "agents": [
@@ -13333,5 +13333,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-26T15:55:32.795183"
+  "lastUpdate": "2026-12-28T08:20:22.619296"
 }
