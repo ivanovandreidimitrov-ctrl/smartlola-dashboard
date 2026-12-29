@@ -1,6 +1,88 @@
 {
   "expenses": [
     {
+      "id": 696,
+      "date": "2026-12-28",
+      "description": "Bon foto Telegram 29.12, 28-12-2026 19:38, doc. 335NS04660; include spumante brut (1,99)",
+      "amount": 10.31,
+      "category": "alimente",
+      "split": "shared",
+      "source": "andrei",
+      "store": "iN's Mercato Ivrea (TO)",
+      "receipt_items": [
+        {
+          "product_name": "Olio semi di girasole",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "Latte di kefir",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "Latte di kefir",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "Latte di kefir",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "Latte di kefir",
+          "price": 1.49,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.49
+        },
+        {
+          "product_name": "Olio semi di girasole",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "Latte di kefir",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "Spum. br. Iv. Millesim.",
+          "price": 1.99,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 1.99
+        },
+        {
+          "product_name": "Latte di kefir",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        },
+        {
+          "product_name": "Latte di kefir",
+          "price": 0.89,
+          "quantity": 1.0,
+          "unit": null,
+          "unit_price": 0.89
+        }
+      ]
+    },
+    {
       "id": 693,
       "date": "2026-12-24",
       "description": "Bon foto Telegram 26.12, 24/12/2026 16:17, doc. 0496-0122; produsele nu au fost trecute (suma citita nu se potriveste)",
@@ -13251,16 +13333,16 @@
     }
   ],
   "db_stats": {
-    "expenses": 633,
-    "expenses_total": 11654.61,
+    "expenses": 634,
+    "expenses_total": 11664.92,
     "ore_lucrate": 127,
     "ore_total": 1279.7,
     "pending": 0,
     "speza_offers": 1492
   },
   "db": {
-    "expenses": 633,
-    "expenses_total": 11654.61,
+    "expenses": 634,
+    "expenses_total": 11664.92,
     "ore_lucrate": 127,
     "ore_total": 1279.7,
     "pending": 0,
@@ -13283,10 +13365,10 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-28T08:20:22.619215"
+    "last_activity": "2026-12-29T06:20:36.342063"
   },
   "backup": {
-    "last_backup": "2026-12-28 01:00",
+    "last_backup": "2026-12-29 01:00",
     "next_backup": "02:00 RO"
   },
   "agents": [
@@ -13333,5 +13415,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-28T08:20:22.619296"
+  "lastUpdate": "2026-12-29T06:20:36.342175"
 }
