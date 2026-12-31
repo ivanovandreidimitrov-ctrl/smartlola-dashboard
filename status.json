@@ -11808,6 +11808,18 @@
   ],
   "ore_lucrate": [
     {
+      "date": "2026-12-31",
+      "santier": "Borgofranco - Ardissone, poi Ivrea - Cond. Il Giardino",
+      "ora_start": "07:00",
+      "ora_end": "12:00",
+      "ore_efective": 5.0,
+      "mezzo": "Renault 529",
+      "ore_normal": 0.0,
+      "ore_guida": 0.0,
+      "ore_extra": 0.0,
+      "colegi": ""
+    },
+    {
       "date": "2026-12-15",
       "santier": "Valtournenche / Cond Petit Mont Fleury",
       "ora_start": "06:30",
@@ -13335,25 +13347,25 @@
   "db_stats": {
     "expenses": 634,
     "expenses_total": 11664.92,
-    "ore_lucrate": 127,
-    "ore_total": 1279.7,
+    "ore_lucrate": 128,
+    "ore_total": 1284.7,
     "pending": 0,
     "speza_offers": 1492
   },
   "db": {
     "expenses": 634,
     "expenses_total": 11664.92,
-    "ore_lucrate": 127,
-    "ore_total": 1279.7,
+    "ore_lucrate": 128,
+    "ore_total": 1284.7,
     "pending": 0,
     "speza_offers": 1492
   },
   "system_health": {
     "gateway": "up",
     "model": "glm-5.4 Cloud",
-    "wifi": "Ethernet 3 (USB tethering)",
-    "wifi_adapter": "Ethernet 3 (USB tethering)",
-    "dns": "172.16.95.95",
+    "wifi": "unknown",
+    "wifi_adapter": "unknown",
+    "dns": "unknown",
     "whatsapp": "active",
     "ollama": "cloud + fallback OCI"
   },
@@ -13365,10 +13377,10 @@
   },
   "andrei": {
     "status": "activ",
-    "last_activity": "2026-12-29T06:20:36.342063"
+    "last_activity": "2026-12-31T14:26:56.609987"
   },
   "backup": {
-    "last_backup": "2026-12-29 01:00",
+    "last_backup": "2026-12-31 01:00",
     "next_backup": "02:00 RO"
   },
   "agents": [
@@ -13415,5 +13427,5 @@
       "model": "—"
     }
   ],
-  "lastUpdate": "2026-12-29T06:20:36.342175"
+  "lastUpdate": "2026-12-31T14:26:56.610055"
 }
